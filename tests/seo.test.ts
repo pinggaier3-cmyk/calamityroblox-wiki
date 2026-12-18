@@ -15,6 +15,9 @@ import { fallbackDetailPaths } from '~/lib/fallback-paths';
 import { site } from '~/config/site';
 import { authors } from '~/config/authors';
 
+/** Locale is 'en' on this fork. Non-default breadcrumb tests still pass a second code. */
+const jaLocale = 'ja' as never;
+
 /** Repo-root-relative source text (contract-test helper, handbook.test.ts style). */
 const src = (rel: string) => readFileSync(fileURLToPath(new URL(`../${rel}`, import.meta.url)), 'utf8');
 
@@ -116,7 +119,7 @@ describe('SEO helpers', () => {
         categoryLabel: 'ボス一覧',
         title: 'エンバーファング攻略',
         slug: 'emberfang',
-        locale: 'ja',
+        locale: jaLocale,
       });
       expect(json.itemListElement[0].item).toMatch(/\/ja\/$/);
     });
@@ -124,11 +127,11 @@ describe('SEO helpers', () => {
 
   describe('simpleBreadcrumbJsonLd', () => {
     it('emits the Home item with a trailing slash for every locale', () => {
-      for (const locale of ['en', 'ja'] as const) {
+      for (const locale of ['en', jaLocale]) {
         const json = simpleBreadcrumbJsonLd({
           pageLabel: 'All Bosses',
           path: '/bosses/',
-          locale,
+          locale: locale as never,
         });
         expect(json['@type']).toBe('BreadcrumbList');
         expect(json.itemListElement[0].item).toMatch(/\/$/);
@@ -182,8 +185,8 @@ describe('SEO helpers', () => {
     });
 
     it('skips the suffix when the title already carries the game name', () => {
-      const t = pageTitle('Anvil Quest Boss Guide');
-      expect(t).toBe('Anvil Quest Boss Guide');
+      const titled = `${site.game.name} Boss Guide`;
+      expect(pageTitle(titled)).toBe(titled);
     });
 
     it('switches to the short suffix for long titles (>50 chars)', () => {

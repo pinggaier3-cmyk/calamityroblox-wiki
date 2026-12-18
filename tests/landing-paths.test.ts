@@ -11,15 +11,20 @@
  * reads the route sources and pins every href-forming literal to the slashed
  * form, following the file-reading pattern of tests/agents-consistency.test.ts.
  */
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, test } from 'vitest';
-import { landingPath } from '~/config/landing';
 import { handbookPath } from '~/lib/handbook';
 import { tutorialPath } from '~/lib/landing-tutorials';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+// apply-template deletes src/config/landing.ts. The path helpers below survive
+// on purpose; the route-file sweep only exists while the landing layer does.
+const hasLanding = existsSync(join(root, 'src/config/landing.ts'));
+const landingPath: (locale: string) => string = hasLanding
+  ? (await import(join(root, 'src/config/landing.ts'))).landingPath
+  : () => '';
 
 /** Every route file rendering through LandingLayout (both landing trees + the two root routes). */
 function landingRouteFiles(): string[] {
@@ -39,11 +44,11 @@ function landingRouteFiles(): string[] {
 }
 
 describe('landing layer trailing-slash contract', () => {
-  test('the route sweep actually finds the landing files (no silent empty scan)', () => {
+  test.skipIf(!hasLanding)('the route sweep actually finds the landing files (no silent empty scan)', () => {
     expect(landingRouteFiles().length).toBeGreaterThanOrEqual(14);
   });
 
-  test('landingPath() ends with "/" for both locales (logo href + toggle fallback)', () => {
+  test.skipIf(!hasLanding)('landingPath() ends with "/" for both locales (logo href + toggle fallback)', () => {
     expect(landingPath('en')).toBe('/landing/');
     expect(landingPath('zh')).toBe('/zh/landing/');
   });
@@ -65,7 +70,7 @@ describe('landing layer trailing-slash contract', () => {
     expect(tutorialPath('zh', '', true)).toBe('/zh/landing/tutorials/');
   });
 
-  test('each of the six alternates-bearing landing pages pins its hreflang pair WITH trailing slashes', () => {
+  test.skipIf(!hasLanding)('each of the six alternates-bearing landing pages pins its hreflang pair WITH trailing slashes', () => {
     // [route file, en href path, zh href path] — the pages whose alternates
     // used to read `${siteUrl}/landing` and 308'd on every crawler visit.
     const expected: Array<[string, string, string]> = [
@@ -87,7 +92,7 @@ describe('landing layer trailing-slash contract', () => {
     }
   });
 
-  test('every hand-written hreflang href in every landing route ends with "/"', () => {
+  test.skipIf(!hasLanding)('every hand-written hreflang href in every landing route ends with "/"', () => {
     const offenders: string[] = [];
     for (const file of landingRouteFiles()) {
       const src = readFileSync(file, 'utf8');
@@ -99,7 +104,7 @@ describe('landing layer trailing-slash contract', () => {
     expect(offenders, `slashless landing hreflang hrefs:\n${offenders.join('\n')}`).toEqual([]);
   });
 
-  test('every string-literal togglePath in the landing routes ends with "/"', () => {
+  test.skipIf(!hasLanding)('every string-literal togglePath in the landing routes ends with "/"', () => {
     const offenders: string[] = [];
     for (const file of landingRouteFiles()) {
       const src = readFileSync(file, 'utf8');

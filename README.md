@@ -1,40 +1,14 @@
-# AnvilWiki ⚒️
+# CALAMITY Roblox Wiki
 
-> 带 AI 内容工作流的游戏 wiki 模板——广告收入 100% 归你。
-> 开源、Cloudflare Pages 原生优化、零成本免费部署上线。
-> fork 后 5 条命令 + 一次点选部署上线;唯一必要开销是一个域名——不会编程也走得完(双手册带路)。
->
-> The game wiki template with an AI-native content workflow — 100% of your ad revenue.
-> Open source, natively optimized for Cloudflare Pages, free to deploy.
-> Five commands and one dashboard click from fork to live; the only required spend is a domain — no coding needed.
+Fan wiki for **CALAMITY**, the Jujutsu Kaisen Roblox RPG by Sushi Deluxe Studios. Canonical site: `https://calamityroblox.wiki`.
 
-**[📖 中文文档](#-中文文档) · [English Documentation](#-english-documentation)**
+Day-one English pages (December 18, 2026): [codes](src/content/wiki/en/codes/calamity-codes.mdx) (none confirmed), [first hour](src/content/wiki/en/guides/beginner-guide.mdx), [techniques](src/content/wiki/en/items/cursed-techniques.mdx), [weapons](src/content/wiki/en/items/weapons.mdx), [tier list](src/content/wiki/en/guides/cursed-technique-tier-list.mdx). Facts live in [`requirements/facts.md`](requirements/facts.md). Ads stay off until keys are filled in `wrangler.toml`.
+
+Built with [AnvilWiki](https://github.com/PNGTRID/AnvilWiki) (Astro + Cloudflare Pages). The sections below are the template's operator manual; the project landing pages are not part of this site.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Astro](https://img.shields.io/badge/Astro-7.x-FF5D01?logo=astro&logoColor=white)](https://astro.build)
 [![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-F38020?logo=cloudflare&logoColor=white)](https://pages.cloudflare.com)
-[![Release](https://img.shields.io/github/v/release/PNGTRID/AnvilWiki?label=Release&color=brightgreen)](https://github.com/PNGTRID/AnvilWiki/releases)
-[![CI](https://github.com/PNGTRID/AnvilWiki/actions/workflows/ci.yml/badge.svg)](https://github.com/PNGTRID/AnvilWiki/actions/workflows/ci.yml)
-[![Live Demo](https://img.shields.io/badge/Demo-anvil.wiki-brightgreen)](https://anvil.wiki/demo/)
-[![Docs](https://img.shields.io/badge/Docs-/landing/docs-8b5cf6)](https://anvil.wiki/landing/docs)
-[![Works with](https://img.shields.io/badge/Works_with-Claude_Code_%7C_Codex_%7C_Cursor_%7C_ZCode-blueviolet)](.agent/skills/)
-
-[![Demo site homepage](public/images/showcase/demo-home.webp)](https://anvil.wiki/demo/)
-
-<p align="center">
-  <a href="https://anvil.wiki/bosses/emberfang/"><img src="public/images/showcase/demo-article.webp" width="32%" alt="Boss stat card"></a>
-  <a href="https://anvil.wiki/codes/all-codes/"><img src="public/images/showcase/demo-codes.webp" width="32%" alt="Codes page — tap to copy"></a>
-  <a href="https://anvil.wiki/guides/weapon-tier-list/"><img src="public/images/showcase/demo-tier-list.webp" width="32%" alt="Weapon tier list"></a>
-</p>
-
-> Boss 数据卡 · 兑换码一键复制 · 武器强度榜——wiki 级呈现的其中三页,点图直达对应页面。Boss stat cards, tap-to-copy codes, tier lists — three of the wiki-grade page types; click through to the live pages.
-
-> Lighthouse 4×100 — 实测于 [anvil.wiki/demo](https://anvil.wiki/demo/)（2026-09-03）
-> 
-> [![Performance 100](https://img.shields.io/badge/Performance-100-058627?style=flat-square&logo=lighthouse&logoColor=white)](https://anvil.wiki/demo/)
-> [![Accessibility 100](https://img.shields.io/badge/Accessibility-100-058627?style=flat-square&logo=lighthouse&logoColor=white)](https://anvil.wiki/demo/)
-> [![Best Practices 100](https://img.shields.io/badge/Best_Practices-100-058627?style=flat-square&logo=lighthouse&logoColor=white)](https://anvil.wiki/demo/)
-> [![SEO 100](https://img.shields.io/badge/SEO-100-058627?style=flat-square&logo=lighthouse&logoColor=white)](https://anvil.wiki/demo/)
 
 ---
 

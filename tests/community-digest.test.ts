@@ -15,13 +15,17 @@
  * without false positives on future legitimate content and stay with the
  * spec checklist + human review at PR merge.
  */
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, test } from 'vitest';
-import digest from '~/components/landing/community-digest.json';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const digestPath = join(root, 'src/components/landing/community-digest.json');
+// The digest ships with the project landing layer. apply-template removes that
+// directory, so a configured fork has nothing to contract-test.
+const hasDigest = existsSync(digestPath);
+const digest = hasDigest ? JSON.parse(readFileSync(digestPath, 'utf8')) : {};
 
 type Raw = Record<string, unknown>;
 
@@ -60,10 +64,10 @@ const PRIVACY_PATTERNS: [string, RegExp][] = [
   ['11-digit phone number', /(?<!\d)1[3-9]\d{9}(?!\d)/],
 ];
 
-const reports = data.reports ?? [];
-const dailyDates = data.daily.map((d) => d.date);
+const reports = hasDigest ? (data.reports ?? []) : [];
+const dailyDates = hasDigest && Array.isArray(data.daily) ? data.daily.map((d: { date: string }) => d.date) : [];
 
-describe('community-digest.json contract (written daily by automation)', () => {
+describe.skipIf(!hasDigest)('community-digest.json contract (written daily by automation)', () => {
   test('top-level envelope is well-formed', () => {
     expect(data.schemaVersion).toBeGreaterThanOrEqual(2);
     expect(data.updated).toMatch(FULL_DATE);

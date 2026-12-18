@@ -70,37 +70,34 @@ export interface SiteConfig {
 }
 
 export const site: SiteConfig = {
-  name: 'Anvil Quest Wiki',
-  shortName: 'AQ Wiki',
-  description:
-    'Complete Anvil Quest wiki with boss guides, tier lists, codes, item locations, and beginner tips. Every guide carries a last-verified date.',
-  domain: 'anvil.wiki',
-  tagline: 'Your forge for everything Anvil Quest',
-  legalNotice:
-    'Anvil Quest Wiki is a fan-made community site. Not affiliated with or endorsed by the game developer.',
-  // 👉 APPLY TEMPLATE: set a real address if you run no social channels —
-  // the contact page renders it as a mailto link.
+  name: 'CALAMITY Roblox Wiki',
+  shortName: 'CAL Wiki',
+  description: 'Fan wiki for CALAMITY, the Jujutsu Kaisen Roblox RPG by Sushi Deluxe Studios. Codes, builds, bosses, and techniques, each dated.',
+  domain: 'calamityroblox.wiki',
+  tagline: 'Early Access Jujutsu Kaisen RPG on Roblox',
+  legalNotice: 'CALAMITY Wiki is a fan-made site. Not affiliated with or endorsed by Sushi Deluxe Studios or Roblox.',
+  // Set a real address if you run no social channels — the contact page
+  // renders it as a mailto link.
   contactEmail: '',
   social: {
-    official: 'https://example.com/anvil-quest',
-    discord: 'https://discord.gg/example',
-    youtube: 'https://youtube.com/@example',
-    twitter: 'https://twitter.com/example',
-    reddit: 'https://reddit.com/r/anvilquest',
+    official: 'https://www.roblox.com/games/113191753203169/CALAMITY',
+    discord: 'https://discord.gg/calamitygame',
+    reddit: 'https://www.reddit.com/r/Calamity_Roblox',
   },
-  // 👉 APPLY TEMPLATE: point these at the game's real canonical pages.
   sameAs: [
-    'https://example.com/anvil-quest',
-    'https://en.wikipedia.org/wiki/Anvil_Quest',
+    'https://www.roblox.com/games/113191753203169/CALAMITY',
+    'https://discord.gg/calamitygame',
+    'https://www.roblox.com/groups/819859458',
   ],
   game: {
-    name: 'Anvil Quest',
+    name: 'CALAMITY',
     platform: 'Roblox',
-    developer: 'Forge Studios',
-    genre: 'Fantasy RPG',
-    releaseDate: '2026-01-15',
+    developer: 'Sushi Deluxe Studios',
+    genre: 'Action RPG',
+    releaseDate: '2026-12-16',
   },
-  // hero.webp is 1200×630 (the recommended OG share aspect ratio).
+  // og:image dims of the SHIPPED hero.webp — if you replace public/images/hero.webp,
+  // update these in src/config/site.ts to match (wrong dims mis-crop share cards).
   ogImageWidth: 1200,
   ogImageHeight: 630,
 };
