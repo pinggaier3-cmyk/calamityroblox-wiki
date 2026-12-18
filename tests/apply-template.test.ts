@@ -69,6 +69,15 @@ import {
 import { CONTENT_TYPES, NAVIGATION_CONFIG, PRESET_ONLY_CATEGORIES } from '../src/config/navigation';
 
 const repoRoot = join(dirname(fileURLToPath(import.meta.url)), '..');
+/** Drift guards below read the shipped template tree. A configured fork has already cleared it. */
+const shippedDemoIdentity = (() => {
+  try {
+    const id = parseSiteTsIdentity(readFileSync(join(repoRoot, 'src/config/site.ts'), 'utf8'));
+    return id !== null && isDemoSiteTsIdentity(id);
+  } catch {
+    return false;
+  }
+})();
 
 function makeInput(overrides: Partial<SkinInput> = {}): SkinInput {
   return {
@@ -261,7 +270,7 @@ describe('rewriteWranglerVars is value-aware (a re-run must not wipe the user en
     expect(rewriteWranglerVars(makeInput(), demoOnce)).toBe(demoOnce);
   });
 
-  test('DEMO_VAR_VALUES covers every live value in the shipped wrangler.toml (drift guard)', () => {
+  test.skipIf(!shippedDemoIdentity)('DEMO_VAR_VALUES covers every live value in the shipped wrangler.toml (drift guard)', () => {
     // If the demo gains a new non-empty env value that is not registered as a
     // demo value, a re-run would PRESERVE it into every fork — the exact leak
     // this list exists to prevent. Every uncommented [vars] value must either
@@ -617,7 +626,7 @@ describe('demo asset inventories stay in sync with setup.yml (drift has shipped 
     ).toBe(true);
   });
 
-  test('every demo public file is covered by the content registry (no silent-keep holes)', () => {
+  test.skipIf(!shippedDemoIdentity)('every demo public file is covered by the content registry (no silent-keep holes)', () => {
     for (const rel of DEMO_PUBLIC_FILES) {
       // The exact-name files (search-console token, retired pre-env IndexNow
       // key file) have no content marker — their identity IS the name.
@@ -820,7 +829,14 @@ describe('hyphen locales (zh-tw / pt-br) generate legal TypeScript', () => {
 });
 
 describe('demo locale deletion is content-aware (rebranded locales must survive re-runs)', () => {
-  test('the shipped demo locale files still carry the site.name marker (marker drift guard)', () => {
+  const shippedDemoLocales = ['en', 'ja'].every((locale) => {
+    const p = join(repoRoot, 'src/locales', `${locale}.json`);
+    return existsSync(p) && isDemoLocaleContent(readFileSync(p, 'utf8'));
+  });
+
+  test.skipIf(!shippedDemoLocales)(
+    'the shipped demo locale files still carry the site.name marker (marker drift guard)',
+    () => {
     for (const locale of ['en', 'ja']) {
       const raw = readFileSync(join(repoRoot, 'src/locales', `${locale}.json`), 'utf8');
       expect(isDemoLocaleContent(raw)).toBe(true);
@@ -852,7 +868,11 @@ describe('demo article clearing is content-aware (re-runs must keep user work)',
     // article that is neither Anvil-Quest-marked nor registered in
     // SITE_PRESETS, BOTH clearing layers would KEEP it forever — this goes red
     // in the template repo until the article carries a marker or joins the
-    // registry. Vacuous in forks after a first-run clear.
+    // registry. Vacuous in forks after a first-run clear: user articles are
+    // supposed to survive, so the "everything shipped is demo" assertion
+    // applies only while en.json is still the demo identity.
+    const enLocale = readFileSync(join(repoRoot, 'src/locales/en.json'), 'utf8');
+    if (!isDemoLocaleContent(enLocale)) return;
     const base = join(repoRoot, 'src/content/wiki');
     const walk = (dir: string): string[] =>
       existsSync(dir)
@@ -888,7 +908,9 @@ describe('demo article clearing is content-aware (re-runs must keep user work)',
     for (const preset of Object.values(SITE_PRESETS)) {
       for (const [locale, files] of Object.entries(preset.demoArticles)) {
         for (const rel of files) {
-          const src = readFileSync(join(base, locale, rel), 'utf8');
+          const file = join(base, locale, rel);
+          if (!existsSync(file)) continue; // fork init already cleared preset demos
+          const src = readFileSync(file, 'utf8');
           expect(
             isDemoArticleContent(src),
             `${locale}/${rel} mentions the Anvil Quest demo game — a registry demo must be brand-independent`,
@@ -940,7 +962,7 @@ describe('setup.yml demo-author removal still matches the real authors.ts', () =
   // changes shape, the regex silently no-ops and the fork ships the demo
   // author. This contract runs the ACTUAL pattern from setup.yml against the
   // ACTUAL authors.ts, so either side drifting goes red here.
-  test('the inline python regex removes exactly the demo block, byte-preserving the rest', () => {
+  test.skipIf(!shippedDemoIdentity)('the inline python regex removes exactly the demo block, byte-preserving the rest', () => {
     const yml = readFileSync(join(repoRoot, '.github/workflows/setup.yml'), 'utf8');
     const literal = yml.match(/re\.sub\(r"((?:[^"\\]|\\.)*)", '\\n', s\)/);
     expect(literal, 'setup.yml demo-author re.sub literal not found — step rewritten?').toBeTruthy();
@@ -1078,7 +1100,7 @@ describe('re-run identity detection (S12: re-run = confirm current, never demo d
     expect(empty.releaseDate).toBe('');
   });
 
-  test('the shipped demo site.ts parses as the demo identity (drift guard)', () => {
+  test.skipIf(!shippedDemoIdentity)('the shipped demo site.ts parses as the demo identity (drift guard)', () => {
     const raw = readFileSync(join(repoRoot, 'src/config/site.ts'), 'utf8');
     const id = parseSiteTsIdentity(raw);
     expect(id).not.toBeNull();
@@ -1233,7 +1255,7 @@ describe('rewriteSiteTs is value-aware on the optional hand-fill fields', () => 
     expect(parseSiteTsIdentity(out)).not.toBeNull();
   });
 
-  test('demo placeholder values are wiped on a first run (shipped-file drift guard)', () => {
+  test.skipIf(!shippedDemoIdentity)('demo placeholder values are wiped on a first run (shipped-file drift guard)', () => {
     const demoSrc = readFileSync(join(repoRoot, 'src/config/site.ts'), 'utf8');
     const out = rewriteSiteTs(demoSrc, makeInput())!;
     for (const demo of DEMO_SITE_OPTIONAL_VALUES) {
@@ -1395,7 +1417,7 @@ describe('rewriteLocaleJson overview/home are re-run-aware (M2)', () => {
 });
 
 describe('stripDemoAuthors — the CLI authors.ts regex (real-file contract + setup.yml parity)', () => {
-  test('removes exactly the demo block from the shipped authors.ts, byte-preserving the rest', () => {
+  test.skipIf(!shippedDemoIdentity)('removes exactly the demo block from the shipped authors.ts, byte-preserving the rest', () => {
     const src = readFileSync(join(repoRoot, 'src/config/authors.ts'), 'utf8');
     const once = stripDemoAuthors(src);
     expect(once.changed).toBe(true);
@@ -1539,7 +1561,7 @@ describe('SITE_PRESETS registry ↔ disk demo files (bidirectional contract)', (
   const wikiBase = join(repoRoot, 'src/content/wiki');
   const coversBase = join(repoRoot, 'src/assets/covers');
 
-  test('preset categories are LEGAL_CONTENT_TYPES subsets in catalog menu order', () => {
+  test.skipIf(!shippedDemoIdentity)('preset categories are LEGAL_CONTENT_TYPES subsets in catalog menu order', () => {
     // Preset-only keys (recipes) are legal content types but absent from the
     // game-wiki NAVIGATION_CONFIG — their menu order is defined by
     // PRESET_ONLY_CATEGORIES (appended after the game keys, in declared
@@ -1575,7 +1597,7 @@ describe('SITE_PRESETS registry ↔ disk demo files (bidirectional contract)', (
     }
   });
 
-  test('every registry demo article exists on disk (forward direction)', () => {
+  test.skipIf(!shippedDemoIdentity)('every registry demo article exists on disk (forward direction)', () => {
     for (const preset of Object.values(SITE_PRESETS)) {
       for (const [locale, files] of Object.entries(preset.demoArticles)) {
         for (const rel of files) {
@@ -1588,7 +1610,7 @@ describe('SITE_PRESETS registry ↔ disk demo files (bidirectional contract)', (
     }
   });
 
-  test('every registry demo cover exists in src/assets/covers (forward direction)', () => {
+  test.skipIf(!shippedDemoIdentity)('every registry demo cover exists in src/assets/covers (forward direction)', () => {
     for (const preset of Object.values(SITE_PRESETS)) {
       for (const name of preset.demoAssets) {
         expect(
@@ -1827,7 +1849,9 @@ describe('preset-aware rewriteLocaleJson (nav/overview labels + cross-preset key
     expect(out.nav.items).toBe('Tools');
   });
 
-  test('a game-wiki FIRST run over the REAL demo ja.json keeps its Japanese labels (zero-breaking)', () => {
+  test.skipIf(!existsSync(join(repoRoot, 'src/locales/ja.json')))(
+    'a game-wiki FIRST run over the REAL demo ja.json keeps its Japanese labels (zero-breaking)',
+    () => {
     // The shipped demo ja.json carries real Japanese nav labels (ボス…). The
     // pre-preset overlay kept them on first runs; gating the overlay on
     // re-runs regressed every non-default locale to English TitleCase
@@ -1943,7 +1967,9 @@ describe('preset demo internal links whitelist (template side of the fork check-
     for (const [locale, files] of Object.entries(preset.demoArticles)) {
       for (const rel of files) {
         const full = `${locale}/${rel}`;
-        test(`${full}: links stay inside ${preset.id} retained categories ∪ system pages`, () => {
+        test.skipIf(!existsSync(join(wikiBase, locale, rel)))(
+          `${full}: links stay inside ${preset.id} retained categories ∪ system pages`,
+          () => {
           const raw = readFileSync(join(wikiBase, locale, rel), 'utf8');
           const closing = raw.indexOf('\n---', 3);
           const body = closing === -1 ? raw : raw.slice(closing + 4);

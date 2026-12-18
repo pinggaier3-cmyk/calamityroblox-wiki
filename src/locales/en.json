@@ -1,24 +1,23 @@
 {
   "$schema": "../../docs/home.schema.json",
   "site": {
-    "name": "Anvil Quest Wiki",
-    "shortName": "AQ Wiki",
-    "description": "Complete Anvil Quest wiki with boss guides, tier lists, codes, item locations, and beginner tips. Every guide carries a last-verified date.",
-    "tagline": "Your forge for everything Anvil Quest",
-    "legalNotice": "Anvil Quest Wiki is a fan-made community site. Not affiliated with or endorsed by the game developer."
+    "name": "CALAMITY Roblox Wiki",
+    "shortName": "CAL Wiki",
+    "description": "Fan wiki for CALAMITY, the Jujutsu Kaisen Roblox RPG by Sushi Deluxe Studios. Codes, builds, bosses, and techniques, each dated.",
+    "tagline": "Early Access Jujutsu Kaisen RPG on Roblox",
+    "legalNotice": "CALAMITY Wiki is a fan-made site. Not affiliated with or endorsed by Sushi Deluxe Studios or Roblox."
   },
   "nav": {
     "home": "Home",
-    "bosses": "Bosses",
-    "guides": "Guides",
-    "items": "Items",
-    "codes": "Codes",
-    "recipes": "Recipes",
     "toggleTheme": "Toggle theme",
     "menu": "Menu",
     "close": "Close",
     "search": "Search",
-    "language": "Language"
+    "language": "Language",
+    "bosses": "Bosses",
+    "guides": "Guides",
+    "items": "Items",
+    "codes": "Codes"
   },
   "search": {
     "placeholder": "Search the wiki...",
@@ -61,19 +60,19 @@
     "codesFaq": [
       {
         "question": "How do I redeem codes?",
-        "answer": "Open the game, click the settings gear in the top-right, paste your code into the Redeem Code field, and confirm. Codes are case-sensitive."
+        "answer": "No redemption menu has been confirmed as of December 18, 2026. Do not follow generic settings-menu steps copied from other Roblox games. If a real menu is added, the codes pages here will show the exact steps."
       },
       {
-        "question": "Why do codes stop working?",
-        "answer": "Codes expire on a schedule set by the developer (usually monthly or tied to update milestones), and some are one-per-account. This page is re-tested regularly."
+        "question": "Why did a code from another site fail?",
+        "answer": "Strings such as TheReturn, Summer2026, and Sorry4TheWait belong to Auras of Calamity, a different Roblox game. They are not codes for this Jujutsu Kaisen RPG."
       },
       {
-        "question": "How often are new codes released?",
-        "answer": "New codes typically arrive with each major game update. Bookmark this page and check back after every patch."
+        "question": "Where do new codes get announced?",
+        "answer": "No official code has been posted. Watch the studio Discord linked in the footer. This wiki adds a code only after it is confirmed, and it does not invent fillers."
       },
       {
         "question": "Do codes expire?",
-        "answer": "Yes — most codes have an expiry date, shown next to each code. Expired codes move to the expired table below."
+        "answer": "There is no confirmed active code and no confirmed expired code. An empty list is the checked result for December 18, 2026, not a missing section."
       }
     ],
     "possiblyOutdated": "This guide was last checked on",
@@ -139,289 +138,158 @@
   },
   "overview": {
     "bosses": {
-      "overviewTitle": "All Bosses",
-      "overviewDescription": "Complete strategy guides for every boss in Anvil Quest, including attack patterns, weaknesses, and recommended loadouts."
+      "overviewTitle": "Bosses and raids",
+      "overviewDescription": "Raid bosses and field curses in the Early Access Jujutsu Kaisen RPG, with only the facts that have a source."
     },
     "guides": {
-      "overviewTitle": "All Guides",
-      "overviewDescription": "In-depth tutorials covering progression, crafting, combat mechanics, and advanced strategies for Anvil Quest."
+      "overviewTitle": "Guides",
+      "overviewDescription": "Beginner steps, technique builds, Heavenly Restriction, and a dated creator tier list for Early Access."
     },
     "items": {
-      "overviewTitle": "All Items",
-      "overviewDescription": "Comprehensive item database with locations, stats, rarity tiers, and crafting recipes."
+      "overviewTitle": "Techniques and weapons",
+      "overviewDescription": "Cursed technique costs, clan discounts, and the weapons shown before Early Access, each marked with its source."
     },
     "codes": {
-      "overviewTitle": "All Codes",
-      "overviewDescription": "Active Anvil Quest codes for free coins, gems, and exclusive items. Verified daily."
-    },
-    "recipes": {
-      "overviewTitle": "All Recipes",
-      "overviewDescription": "Template demo recipes — swap in your own tested cooking."
+      "overviewTitle": "Codes",
+      "overviewDescription": "Working-code status for the Roblox Jujutsu Kaisen RPG. Zero confirmed codes as of December 18, 2026."
     }
   },
   "home": {
     "meta": {
-      "title": "Anvil Quest Wiki - Complete Boss Guides, Codes & Tier Lists",
-      "description": "The most complete Anvil Quest wiki. Boss strategies, active codes, item locations, tier lists, and beginner guides. Every page shows when it was last verified."
-    },
-    "hero": {
-      "badge": "Fan-Made Community Wiki",
-      "title": "Anvil Quest Wiki",
-      "description": "Your complete guide to Anvil Quest. Boss strategies, active codes, item locations, tier lists, and everything you need to master the forge.",
-      "ctaPrimary": "Play Anvil Quest",
-      "ctaSecondary": "Browse Guides",
-      "videoId": ""
+      "title": "CALAMITY Roblox Wiki — Codes, Guides & Tier Lists",
+      "description": "Fan wiki for CALAMITY, the Jujutsu Kaisen Roblox RPG by Sushi Deluxe Studios. Codes, builds, bosses, and techniques, each dated."
     },
     "updates": {
-      "title": "Recent Updates"
+      "title": "Recent updates"
+    },
+    "popular": {
+      "badge": "Start here",
+      "title": "Day-one pages",
+      "quickLinks": [
+        { "label": "Codes (none live)", "href": "/codes/calamity-codes" },
+        { "label": "First hour", "href": "/guides/beginner-guide" },
+        { "label": "Technique tier list", "href": "/guides/cursed-technique-tier-list" }
+      ]
+    },
+    "closingCta": {
+      "title": "Early Access is live",
+      "description": "The main experience costs 400 Robux as of December 18, 2026. Bookmark the codes page and recheck it after Discord announcements.",
+      "primary": "Play on Roblox",
+      "secondary": "Join Discord"
+    },
+    "hero": {
+      "badge": "Early Access · December 2026",
+      "title": "CALAMITY Roblox Wiki",
+      "description": "No working codes as of December 18, 2026. Dated guides for techniques, builds, bosses, and weapons — not the Terraria mod or Auras of Calamity.",
+      "ctaPrimary": "Play on Roblox",
+      "ctaSecondary": "Browse guides",
+      "videoId": ""
     },
     "start": {
-      "badge": "Start Here",
-      "title": "Your Anvil Quest Journey",
+      "badge": "Quick start",
+      "title": "Jump straight in",
       "cards": [
         {
           "number": "1",
-          "title": "Beginner Guide",
-          "description": "New to Anvil Quest? Start here with the essential mechanics, controls, and your first hour walkthrough.",
+          "title": "Codes",
+          "description": "Zero confirmed codes. Lookalikes listed.",
+          "icon": "lucide:gift",
+          "href": "/codes/calamity-codes"
+        },
+        {
+          "number": "2",
+          "title": "First hour",
+          "description": "20 points, controls, and the Shrine",
           "icon": "lucide:book-open",
           "href": "/guides/beginner-guide"
         },
         {
-          "number": "2",
-          "title": "Active Codes",
-          "description": "Redeem the latest codes for free coins, gems, and exclusive cosmetic items.",
-          "icon": "lucide:gift",
-          "href": "/codes"
-        },
-        {
           "number": "3",
-          "title": "Boss Strategies",
-          "description": "Complete guides for every boss with attack patterns, weaknesses, and recommended loadouts.",
-          "icon": "lucide:swords",
-          "href": "/bosses"
-        },
-        {
-          "number": "4",
-          "title": "Weapon Tier List",
-          "description": "Ranking every weapon from S to C based on DPS, utility, and synergy.",
-          "icon": "lucide:list-ordered",
-          "href": "/guides/weapon-tier-list"
-        }
-      ]
-    },
-    "popular": {
-      "badge": "Trending Now",
-      "title": "Most Read This Week",
-      "quickLinks": [
-        {
-          "label": "Emberfang Boss Guide",
-          "href": "/bosses/emberfang"
-        },
-        {
-          "label": "Best Weapons Tier List",
-          "href": "/guides/weapon-tier-list"
-        },
-        {
-          "label": "Beginner Guide",
-          "href": "/guides/beginner-guide"
-        },
-        {
-          "label": "All Active Codes",
-          "href": "/codes"
+          "title": "Tier list",
+          "description": "One creator's Dec 10 ranking",
+          "icon": "lucide:bar-chart-3",
+          "href": "/guides/cursed-technique-tier-list"
         }
       ]
     },
     "explore": {
-      "title": "Explore the Wiki",
-      "description": "Everything you need, organized by category. Pick a topic and dive in.",
+      "title": "Explore",
+      "description": "Checked December 18, 2026. Mechanic numbers below are pre-Early Access community notes unless a row says otherwise.",
       "modules": [
         {
           "order": 1,
-          "name": "Anvil Quest Codes",
-          "description": "Active codes for free coins, gems, and exclusive items. Updated daily.",
-          "href": "/codes",
+          "name": "Code status",
+          "description": "Nothing to copy until the studio posts one",
+          "href": "/codes/calamity-codes",
           "displayType": "badge-list",
           "highlights": [
             {
-              "label": "ADVENT-2026",
-              "detail": "+250 Gold · expires Dec 25",
-              "badge": "Active"
-            },
-            {
-              "label": "ASHENKEEP",
-              "detail": "Ashen Keep cosmetic set",
-              "badge": "Active"
-            },
-            {
-              "label": "NEWPLAYER",
-              "detail": "Starter bundle (new accounts)",
-              "badge": "Active"
+              "label": "None verified",
+              "detail": "Five code roundups on Dec 17–18 found no active or expired code",
+              "badge": "None"
             }
           ]
         },
         {
           "order": 2,
-          "name": "Boss Strategies",
-          "description": "Complete guides for every boss with attack patterns and weaknesses.",
-          "href": "/bosses",
-          "displayType": "labeled-cards",
+          "name": "First hour",
+          "description": "Spend points, then open a Shrine",
+          "href": "/guides/beginner-guide",
+          "displayType": "steps",
           "highlights": [
-            {
-              "label": "Emberfang",
-              "detail": "Frost warden, early-game gatekeeper"
-            },
-            {
-              "label": "Stormcaller",
-              "detail": "Fire titan, mid-game DPS check"
-            },
-            {
-              "label": "Voidking",
-              "detail": "Final boss, requires full prep"
-            }
+            { "label": "1", "detail": "Pick Infinite lives on the first character" },
+            { "label": "2", "detail": "Spend 20 points on a clan and a technique" },
+            { "label": "3", "detail": "Kneel at a Shrine for stats, the skill tree, and vows" }
           ]
         },
         {
           "order": 3,
-          "name": "Progression Guides",
-          "description": "Leveling routes, class builds, and endgame preparation.",
-          "href": "/guides",
-          "displayType": "steps",
+          "name": "Creator tier snapshot",
+          "description": "Biggleton, December 10, before the reported Mahoraga change",
+          "href": "/guides/cursed-technique-tier-list",
+          "displayType": "ranked-grid",
           "highlights": [
-            {
-              "label": "1",
-              "detail": "Pick a starting class"
-            },
-            {
-              "label": "2",
-              "detail": "Clear the tutorial forge"
-            },
-            {
-              "label": "3",
-              "detail": "Unlock the Shattered Isles"
-            },
-            {
-              "label": "4",
-              "detail": "Defeat your first world boss"
-            }
+            { "label": "S", "detail": "Ten Shadows, Shrine, Technique Extinguishment, Copy, Curse Manipulation" },
+            { "label": "A", "detail": "Limitless and Cursed Energy Discharge" },
+            { "label": "B", "detail": "Blood Manipulation and Projection Sorcery" }
           ]
         },
         {
           "order": 4,
-          "name": "Weapon Tier List",
-          "description": "Ranking every weapon from S to C based on DPS, utility, and synergy.",
-          "href": "/guides/weapon-tier-list",
-          "displayType": "ranked-grid",
+          "name": "Reference tables",
+          "description": "Costs and names only — no invented drop rates",
+          "href": "/items/cursed-techniques",
+          "displayType": "labeled-cards",
           "highlights": [
-            {
-              "label": "S",
-              "detail": "Voidforge Blade, Stormcaller"
-            },
-            {
-              "label": "A",
-              "detail": "Emberclaw, Frostpike"
-            },
-            {
-              "label": "B",
-              "detail": "Ironwood Bow, Mace of Dawn"
-            },
-            {
-              "label": "C",
-              "detail": "Starter weapons"
-            }
-          ]
-        },
-        {
-          "order": 5,
-          "name": "Update History",
-          "description": "Major patches and events, newest first.",
-          "href": "/recent",
-          "displayType": "timeline",
-          "highlights": [
-            {
-              "label": "v2.5",
-              "detail": "New raid: Shadowforge released",
-              "badge": "Latest"
-            },
-            {
-              "label": "v2.4",
-              "detail": "Rebalanced all S-tier weapons"
-            },
-            {
-              "label": "v2.3",
-              "detail": "Added 3 new bosses"
-            },
-            {
-              "label": "v2.2",
-              "detail": "Launched season pass system"
-            }
-          ]
-        },
-        {
-          "order": 6,
-          "name": "Video Guides",
-          "description": "Watch the best Anvil Quest walkthroughs and boss fights.",
-          "href": "/guides",
-          "displayType": "video-grid",
-          "highlights": [
-            {
-              "title": "Beginner Walkthrough",
-              "youtubeId": "dQw4w9WgXcQ",
-              "duration": "12:34"
-            },
-            {
-              "title": "All Bosses Ranked",
-              "youtubeId": "aaaaaaaaaaa",
-              "duration": "18:42"
-            },
-            {
-              "title": "Speedrun Guide",
-              "youtubeId": "bbbbbbbbbbb",
-              "duration": "25:10"
-            },
-            {
-              "title": "Hidden Secrets",
-              "youtubeId": "ccccccccccc",
-              "duration": "9:15"
-            }
+            { "label": "12 techniques", "detail": "Inverse at 3 points through Shrine at 18" },
+            { "label": "10 weapons", "detail": "Most characters carry two at a time" },
+            { "label": "Hanami", "detail": "Final boss of the 10-wave Cursed Warehouse raid" },
+            { "label": "Ten Shadows", "detail": "16 points, or 12 on a Zen'in" }
           ]
         }
       ]
     },
     "faq": {
-      "title": "Frequently Asked Questions",
-      "description": "Quick answers to the most common questions about Anvil Quest.",
+      "title": "FAQ",
+      "description": "Early Access facts checked on December 18, 2026",
       "items": [
         {
-          "question": "What is Anvil Quest?",
-          "answer": "Anvil Quest is a fantasy RPG on Roblox where you play as a blacksmith apprentice forging weapons and battling bosses across the Shattered Isles. It launched in January 2026 and has over 12 million visits."
+          "question": "Is this the Terraria Calamity mod?",
+          "answer": "No. This wiki covers the Jujutsu Kaisen Roblox RPG by Sushi Deluxe Studios. It is also not Auras of Calamity, and it is not the account @rblxCALAMITY."
         },
         {
-          "question": "Which class should beginners pick in Anvil Quest?",
-          "answer": "Warrior is the most beginner-friendly class thanks to high HP and simple mechanics. Once you understand the game, Rogue offers the highest damage output for experienced players."
+          "question": "Are there any working codes?",
+          "answer": "No. As of December 18, 2026 there are zero confirmed active codes and zero confirmed expired codes, and no redemption menu has been verified."
         },
         {
-          "question": "How do I redeem codes in Anvil Quest?",
-          "answer": "Open the game, click the settings gear in the top-right, paste your code into the 'Redeem Code' field, and hit confirm. Codes are case-sensitive."
-        },
-        {
-          "question": "Is Anvil Quest free to play?",
-          "answer": "Yes, Anvil Quest is completely free on Roblox. There are optional cosmetic microtransactions, but they do not affect gameplay balance."
-        },
-        {
-          "question": "How often does Anvil Quest update?",
-          "answer": "Forge Studios releases major content updates roughly every two weeks, with smaller hotfixes in between. New bosses and codes are typically added with each major patch."
+          "question": "How much is Early Access?",
+          "answer": "The main game page's Early Access pass is 400 Robux. Two other official places still showed 800 Robux on the same day. Full release timing is not an official date."
         }
       ]
-    },
-    "closingCta": {
-      "title": "Ready to Master the Forge?",
-      "description": "Bookmark this wiki and check back daily for new codes, boss guides, and tier list updates.",
-      "primary": "Play Anvil Quest",
-      "secondary": "Join Our Discord"
     }
   },
   "footer": {
-    "playGame": "Play Anvil Quest",
+    "playGame": "Play CALAMITY Roblox",
     "officialDiscord": "Official Discord",
     "officialYoutube": "Official YouTube",
     "officialTwitter": "Official Twitter",
@@ -432,7 +300,7 @@
     "termsOfService": "Terms of Service",
     "copyright": "Copyright",
     "contact": "Contact",
-    "copyrightText": "© 2026 Anvil Quest Wiki. Fan-made, not affiliated with Forge Studios.",
+    "copyrightText": "© 2026 CALAMITY Roblox Wiki. All rights reserved.",
     "community": "Community",
     "legal": "Legal"
   }
