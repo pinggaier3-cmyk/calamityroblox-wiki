@@ -240,6 +240,15 @@ const privacyLabel = consent?.privacyLabel ?? footerStrings.privacyPolicy ?? 'Pr
     {/* Google Search Console verification (optional) */}
     {gscVerification && <meta name="google-site-verification" content={gscVerification} />}
 
+    {/* Site-wide Google AdSense loader for calamityroblox.wiki. Static so
+        every page emits the tag once in <head>. Slot units stay env-gated. */}
+    <script
+      is:inline
+      async
+      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4724448494144505"
+      crossorigin="anonymous"
+    ></script>
+
     {/*
       Analytics / AdSense are injected DYNAMICALLY (consent-gated).
       BaseLayout only defines the loader; CookieConsent.astro calls it after
