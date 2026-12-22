@@ -4,13 +4,23 @@
  * No English fallback (list accuracy rule, PRD §9.3).
  * Route only generates paths for tags that exist in the locale, so a null
  * label here means the tag exists in another locale only → empty state.
+ *
+ * Thin tag archives were ranking ahead of dedicated guides (GSC, Dec 2026).
+ * When a tag has a matching hub article, this page leads with that guide
+ * so crawlers and readers land on the sourced page instead of the archive.
  */
 import { Icon } from 'astro-icon/components';
 import LocaleLayout from '~/components/layout/LocaleLayout.astro';
 import ArticleCover from '~/components/article/ArticleCover.astro';
 import { type Locale } from '~/i18n/routing';
 import { getUi } from '~/i18n/ui';
-import { getEntriesByTag, localesForTag, parseEntryId, tagLabelFor } from '~/lib/content';
+import {
+  getEntriesByTag,
+  getEntryWithFallback,
+  localesForTag,
+  parseEntryId,
+  tagLabelFor,
+} from '~/lib/content';
 import { pageTitle, simpleBreadcrumbJsonLd, urlListJsonLd } from '~/lib/seo';
 import { detailPath, homeUrl, tagPath, tagsPath } from '~/lib/url';
 import { siteUrl } from '~/config/site';
@@ -25,11 +35,33 @@ const ui = getUi(locale);
 const nav = ui.nav;
 const shared = ui.shared;
 
-const label = await tagLabelFor(tagSlug, locale);
-const title = label ?? tagSlug;
-const description = `${title} — ${shared.allTags} · ${ui.site.tagline}`;
+/** Tags whose dedicated article should outrank the thin archive. */
+const TAG_HUB_TARGETS: Record<string, { category: string; slug: string }> = {
+  'ten-shadows': { category: 'guides', slug: 'ten-shadows-mahoraga' },
+  weapons: { category: 'items', slug: 'weapons' },
+  'heavenly-restriction': { category: 'guides', slug: 'heavenly-restriction-build' },
+  builds: { category: 'guides', slug: 'best-builds' },
+  'tier-list': { category: 'guides', slug: 'cursed-technique-tier-list' },
+  techniques: { category: 'items', slug: 'cursed-techniques' },
+  codes: { category: 'codes', slug: 'calamity-codes' },
+};
+
+function displayTagLabel(raw: string): string {
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(raw)) return raw;
+  return raw
+    .split('-')
+    .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+    .join(' ');
+}
+
+const rawLabel = (await tagLabelFor(tagSlug, locale)) ?? tagSlug;
+const title = displayTagLabel(rawLabel);
+const description = `${title} articles · ${ui.site.tagline}`;
 
 const entries = await getEntriesByTag(tagSlug, locale);
+const hubTarget = TAG_HUB_TARGETS[tagSlug];
+const hub = hubTarget ? await getEntryWithFallback(hubTarget.category, hubTarget.slug, locale) : null;
+const hubHref = hubTarget ? detailPath(hubTarget.category, hubTarget.slug, locale) : null;
 // Tag pages don't fall back — only offer languages where the tag exists.
 const availableLocales = await localesForTag(tagSlug);
 
@@ -67,12 +99,35 @@ const jsonLd = [
       </nav>
       <div class="mt-2 flex items-center gap-3">
         <Icon name="lucide:tag" class="h-7 w-7 text-nav" />
-        <h1 class="text-3xl font-extrabold tracking-tight">#{title}</h1>
+        <h1 class="text-3xl font-extrabold tracking-tight">{title}</h1>
         <span class="rounded-full bg-muted px-2.5 py-0.5 text-sm text-muted-foreground">
           {entries.length} {shared.articlesCount}
         </span>
       </div>
     </header>
+
+    {
+      hub && hubHref && (
+        <aside class="rounded-lg border border-nav/30 bg-card p-5">
+          <p class="text-xs font-semibold uppercase tracking-wider text-nav">
+            {shared.tagHubLabel}
+          </p>
+          <h2 class="mt-1 text-xl font-bold leading-snug">
+            <a href={hubHref} class="hover:text-nav hover:underline">
+              {hub.entry.data.title}
+            </a>
+          </h2>
+          <p class="mt-2 text-sm text-muted-foreground">{hub.entry.data.description}</p>
+          <a
+            href={hubHref}
+            class="mt-3 inline-flex items-center gap-1 text-sm font-medium text-foreground hover:text-nav"
+          >
+            {shared.tagHubCta}
+            <Icon name="lucide:arrow-right" class="h-3 w-3" />
+          </a>
+        </aside>
+      )
+    }
 
     {
       entries.length === 0 ? (

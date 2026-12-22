@@ -227,6 +227,9 @@ function decodeSitemapPath(url: string): string {
 }
 
 const noindexPaths = new Set<string>();
+// /about/ is a thin legal page that was competing with homepage head terms
+// (GSC 2026-12-01 to 2026-12-22). The page itself emits noindex, follow.
+noindexPaths.add('/about');
 const localeCoverage = new Map<string, Set<string>>();
 const detailCoverage = new Map<string, Set<string>>();
 const categoryCoverage = new Map<string, Set<string>>();

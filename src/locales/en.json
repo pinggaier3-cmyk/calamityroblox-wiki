@@ -3,7 +3,7 @@
   "site": {
     "name": "CALAMITY Roblox Wiki",
     "shortName": "CAL Wiki",
-    "description": "Fan wiki for CALAMITY, the Jujutsu Kaisen Roblox RPG by Sushi Deluxe Studios. Codes, builds, bosses, and techniques, each dated.",
+    "description": "CALAMITY Roblox wiki for the Jujutsu Kaisen RPG. Codes status, cursed technique tier list, weapons list, and Ten Shadows plus Heavenly Restriction builds.",
     "tagline": "Early Access Jujutsu Kaisen RPG on Roblox",
     "legalNotice": "CALAMITY Wiki is a fan-made site. Not affiliated with or endorsed by Sushi Deluxe Studios or Roblox."
   },
@@ -97,6 +97,8 @@
     "gameVersion": "Game version",
     "allTags": "All Tags",
     "tagsIndexDescription": "Browse all articles by topic.",
+    "tagHubLabel": "Dedicated guide",
+    "tagHubCta": "Open the full page",
     "articlesCount": "articles",
     "recentTitle": "Recent Updates",
     "recentDescription": "The latest articles and updates across the wiki, newest first.",
@@ -156,8 +158,8 @@
   },
   "home": {
     "meta": {
-      "title": "CALAMITY Roblox Wiki — Codes, Guides & Tier Lists",
-      "description": "Fan wiki for CALAMITY, the Jujutsu Kaisen Roblox RPG by Sushi Deluxe Studios. Codes, builds, bosses, and techniques, each dated."
+      "title": "CALAMITY Roblox Wiki: Codes, Tier List, Weapons & Builds",
+      "description": "CALAMITY Roblox wiki for the Jujutsu Kaisen RPG. Codes status, cursed technique tier list, weapons list, and Ten Shadows plus Heavenly Restriction builds."
     },
     "updates": {
       "title": "Recent updates"
@@ -166,9 +168,12 @@
       "badge": "Start here",
       "title": "Day-one pages",
       "quickLinks": [
-        { "label": "Codes (none live)", "href": "/codes/calamity-codes" },
-        { "label": "First hour", "href": "/guides/beginner-guide" },
-        { "label": "Technique tier list", "href": "/guides/cursed-technique-tier-list" }
+        { "label": "Codes (none live)", "href": "/codes/calamity-codes/" },
+        { "label": "Technique tier list", "href": "/guides/cursed-technique-tier-list/" },
+        { "label": "Weapons list", "href": "/items/weapons/" },
+        { "label": "Ten Shadows guide", "href": "/guides/ten-shadows-mahoraga/" },
+        { "label": "Heavenly Restriction build", "href": "/guides/heavenly-restriction-build/" },
+        { "label": "Best builds", "href": "/guides/best-builds/" }
       ]
     },
     "closingCta": {
@@ -180,7 +185,7 @@
     "hero": {
       "badge": "Early Access · December 2026",
       "title": "CALAMITY Roblox Wiki",
-      "description": "No working codes as of December 18, 2026. Dated guides for techniques, builds, bosses, and weapons — not the Terraria mod or Auras of Calamity.",
+      "description": "Codes, cursed technique tier list, weapons, and builds for the Jujutsu Kaisen Roblox RPG. No working codes as of December 18, 2026. Not the Terraria mod or Auras of Calamity.",
       "ctaPrimary": "Play on Roblox",
       "ctaSecondary": "Browse guides",
       "videoId": ""
@@ -194,21 +199,28 @@
           "title": "Codes",
           "description": "Zero confirmed codes. Lookalikes listed.",
           "icon": "lucide:gift",
-          "href": "/codes/calamity-codes"
+          "href": "/codes/calamity-codes/"
         },
         {
           "number": "2",
-          "title": "First hour",
-          "description": "20 points, controls, and the Shrine",
-          "icon": "lucide:book-open",
-          "href": "/guides/beginner-guide"
-        },
-        {
-          "number": "3",
           "title": "Tier list",
           "description": "One creator's Dec 10 ranking",
           "icon": "lucide:bar-chart-3",
-          "href": "/guides/cursed-technique-tier-list"
+          "href": "/guides/cursed-technique-tier-list/"
+        },
+        {
+          "number": "3",
+          "title": "Weapons",
+          "description": "Ten shown names. Most carry two.",
+          "icon": "lucide:swords",
+          "href": "/items/weapons/"
+        },
+        {
+          "number": "4",
+          "title": "Builds",
+          "description": "Ten Shadows, Shrine, Restriction",
+          "icon": "lucide:hammer",
+          "href": "/guides/best-builds/"
         }
       ]
     },
@@ -220,7 +232,7 @@
           "order": 1,
           "name": "Code status",
           "description": "Nothing to copy until the studio posts one",
-          "href": "/codes/calamity-codes",
+          "href": "/codes/calamity-codes/",
           "displayType": "badge-list",
           "highlights": [
             {
@@ -234,7 +246,7 @@
           "order": 2,
           "name": "First hour",
           "description": "Spend points, then open a Shrine",
-          "href": "/guides/beginner-guide",
+          "href": "/guides/beginner-guide/",
           "displayType": "steps",
           "highlights": [
             { "label": "1", "detail": "Pick Infinite lives on the first character" },
@@ -246,7 +258,7 @@
           "order": 3,
           "name": "Creator tier snapshot",
           "description": "Biggleton, December 10, before the reported Mahoraga change",
-          "href": "/guides/cursed-technique-tier-list",
+          "href": "/guides/cursed-technique-tier-list/",
           "displayType": "ranked-grid",
           "highlights": [
             { "label": "S", "detail": "Ten Shadows, Shrine, Technique Extinguishment, Copy, Curse Manipulation" },
@@ -256,15 +268,15 @@
         },
         {
           "order": 4,
-          "name": "Reference tables",
-          "description": "Costs and names only — no invented drop rates",
-          "href": "/items/cursed-techniques",
+          "name": "Weapons list",
+          "description": "Ten shown names. Most characters carry two. No drop table.",
+          "href": "/items/weapons/",
           "displayType": "labeled-cards",
           "highlights": [
-            { "label": "12 techniques", "detail": "Inverse at 3 points through Shrine at 18" },
-            { "label": "10 weapons", "detail": "Most characters carry two at a time" },
-            { "label": "Hanami", "detail": "Final boss of the 10-wave Cursed Warehouse raid" },
-            { "label": "Ten Shadows", "detail": "16 points, or 12 on a Zen'in" }
+            { "label": "10 weapons", "detail": "Katana through Sukuna's Dagger, names only" },
+            { "label": "Two slots", "detail": "Most characters carry at most two weapons" },
+            { "label": "Kamutoke", "detail": "The only published card: 8.4 damage, 1.8 speed" },
+            { "label": "Restriction pair", "detail": "Creators name Spear of Heaven and Soul Split Katana" }
           ]
         }
       ]
