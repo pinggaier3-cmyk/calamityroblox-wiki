@@ -72,7 +72,8 @@ export interface SiteConfig {
 export const site: SiteConfig = {
   name: 'CALAMITY Roblox Wiki',
   shortName: 'CAL Wiki',
-  description: 'Fan wiki for CALAMITY, the Jujutsu Kaisen Roblox RPG by Sushi Deluxe Studios. Codes, builds, bosses, and techniques, each dated.',
+  description:
+    'CALAMITY Roblox wiki for the Jujutsu Kaisen RPG. Codes status, cursed technique tier list, weapons list, and Ten Shadows plus Heavenly Restriction builds.',
   domain: 'calamityroblox.wiki',
   tagline: 'Early Access Jujutsu Kaisen RPG on Roblox',
   legalNotice: 'CALAMITY Wiki is a fan-made site. Not affiliated with or endorsed by Sushi Deluxe Studios or Roblox.',

@@ -251,4 +251,17 @@ describe('SEO helpers', () => {
       expect(page).toContain('noindex={entry.data.noindex || isFallback}');
     });
   });
+
+  describe('about page de-optimization (contract)', () => {
+    it('about emits noindex, follow and stays out of the sitemap', () => {
+      const about = src('src/pages/about.astro');
+      expect(about).toContain('noindex={true}');
+      expect(about).toContain('noindexFollow={true}');
+      expect(about).toContain('titleSuffix=""');
+      expect(src('astro.config.ts')).toContain("noindexPaths.add('/about')");
+      expect(src('src/components/layout/BaseLayout.astro')).toContain(
+        "noindexFollow ? 'noindex, follow'",
+      );
+    });
+  });
 });
