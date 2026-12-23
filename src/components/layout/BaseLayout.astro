@@ -109,7 +109,7 @@ const hasIdentity =
   title.includes(suffix) ||
   title.includes(site.name) ||
   title.includes(site.shortName) ||
-  title.includes(site.game.name);
+  title.toLowerCase().includes(site.game.name.toLowerCase());
 const fullTitle = suffix && !hasIdentity ? `${title} — ${suffix}` : title;
 const orgJsonLd = organizationJsonLd();
 
