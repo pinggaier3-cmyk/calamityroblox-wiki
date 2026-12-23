@@ -28,7 +28,7 @@
 |---|---|---|
 | 1 | https://progameguides.com/roblox/calamity-codes/ | 无活跃码；未确认兑换系统 |
 | 2 | https://www.mrguider.org/roblox/calamity-codes/ | 无有效码；兑换步骤为通用模板；称码奖励 rerolls（本游戏不抽卡，说法存疑） |
-| 3 | https://www.destructoid.com/calamity-codes/ （roblox 词序下为第 4） | 无活跃/过期码；称「found the CALAMITY Trello」但页面未给出链接 |
+| 3 | https://www.destructoid.com/calamity-codes/ （roblox 词序下为第 4） | 12-18：无活跃/过期码；称「found the CALAMITY Trello」但页面未给出链接。12-23 官方看板已核验为 https://trello.com/b/K8NvypWm/calamity-official |
 | 4 | https://robloxcalamity.org/codes/ | 12-15 核查，0 个码 |
 | 5 | https://codedrop.gg/calamity-island-codes | **Calamity Island，意图错位** |
 | 6 | https://beebom.com/kalye-codes/ | **Kalye，意图错位** |
