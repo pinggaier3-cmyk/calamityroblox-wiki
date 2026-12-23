@@ -34,6 +34,9 @@ const overview = (
 const navItem = NAVIGATION_CONFIG.find((n) => n.key === category);
 
 const title = overview?.overviewTitle ?? nav[category] ?? category;
+// Breadcrumbs stay on the short nav label. The SERP/H1 title can be longer
+// than a crumb, and leaking it into BreadcrumbList JSON-LD is a schema smell.
+const crumbLabel = nav[category] ?? title;
 // Localized default (locale JSON shared.defaultListDescription) — a hardcoded
 // English sentence here would leak into every locale the moment a fork adds
 // a 5th category without an overview entry. `|| title` (not ??) so an empty
@@ -71,7 +74,7 @@ const jsonLd = [
       ]
     : []),
   simpleBreadcrumbJsonLd({
-    pageLabel: title,
+    pageLabel: crumbLabel,
     path: listPath(category, locale),
     locale,
     homeLabel: nav.home,
@@ -95,7 +98,7 @@ const jsonLd = [
       <nav class="text-sm text-muted-foreground" aria-label={shared.breadcrumbAria ?? 'Breadcrumb'}>
         <a href={homeUrl(locale)} class="hover:text-nav">{nav.home}</a>
         <span class="mx-1">/</span>
-        <span class="text-foreground">{title}</span>
+        <span class="text-foreground">{crumbLabel}</span>
       </nav>
       <div class="mt-2 flex items-center gap-3">
         {navItem && <Icon name={navItem.icon} class="h-7 w-7 text-nav" />}

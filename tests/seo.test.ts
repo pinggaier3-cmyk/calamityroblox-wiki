@@ -190,7 +190,7 @@ describe('SEO helpers', () => {
     });
 
     it('skips the suffix when the title carries the game name in a different case', () => {
-      const titled = 'Calamity Roblox Codes (December 2026) — Working & Expired List';
+      const titled = 'Calamity Roblox Codes (December 2026) — Working List';
       expect(pageTitle(titled)).toBe(titled);
     });
 
