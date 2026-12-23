@@ -189,6 +189,11 @@ describe('SEO helpers', () => {
       expect(pageTitle(titled)).toBe(titled);
     });
 
+    it('skips the suffix when the title carries the game name in a different case', () => {
+      const titled = 'Calamity Roblox Codes (December 2026) — Working & Expired List';
+      expect(pageTitle(titled)).toBe(titled);
+    });
+
     it('switches to the short suffix for long titles (>50 chars)', () => {
       const long = 'Best Weapons and Armor for Early Game Players Ranked';
       const t = pageTitle(long);

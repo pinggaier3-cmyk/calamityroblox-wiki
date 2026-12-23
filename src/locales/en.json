@@ -152,8 +152,8 @@
       "overviewDescription": "Cursed technique costs, clan discounts, and the weapons shown before Early Access, each marked with its source."
     },
     "codes": {
-      "overviewTitle": "Codes",
-      "overviewDescription": "Working-code status for the Roblox Jujutsu Kaisen RPG. Zero confirmed codes as of December 23, 2026."
+      "overviewTitle": "Calamity Roblox Codes (December 2026) — Working & Expired List",
+      "overviewDescription": "Calamity Roblox codes for December 2026: no working or expired codes, no confirmed rewards, and no verified in-game redeem steps. Lookalikes listed."
     }
   },
   "home": {
@@ -168,7 +168,7 @@
       "badge": "Start here",
       "title": "Day-one pages",
       "quickLinks": [
-        { "label": "Codes (none live)", "href": "/codes/calamity-codes/" },
+        { "label": "Codes (none live)", "href": "/codes/" },
         { "label": "Technique tier list", "href": "/guides/cursed-technique-tier-list/" },
         { "label": "Weapons list", "href": "/items/weapons/" },
         { "label": "Ten Shadows guide", "href": "/guides/ten-shadows-mahoraga/" },
@@ -199,7 +199,7 @@
           "title": "Codes",
           "description": "Zero confirmed codes. Lookalikes listed.",
           "icon": "lucide:gift",
-          "href": "/codes/calamity-codes/"
+          "href": "/codes/"
         },
         {
           "number": "2",
@@ -232,7 +232,7 @@
           "order": 1,
           "name": "Code status",
           "description": "Nothing to copy until the studio posts one",
-          "href": "/codes/calamity-codes/",
+          "href": "/codes/",
           "displayType": "badge-list",
           "highlights": [
             {
