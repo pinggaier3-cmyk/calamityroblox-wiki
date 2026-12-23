@@ -64,7 +64,10 @@ const navItem = NAVIGATION_CONFIG.find((n) => n.key === entry.data.category);
 const parsed = parseEntryId(entry.id);
 const slug = parsed?.slug ?? '';
 const category = entry.data.category;
-const categoryLabel = overview?.overviewTitle ?? nav[category] ?? category;
+// overviewTitle is the list-page H1 / SERP title. Article breadcrumbs and the
+// category chip stay on the short nav label so a long codes SERP title does
+// not leak into Home / Codes / article chrome or BreadcrumbList JSON-LD.
+const categoryLabel = nav[category] ?? overview?.overviewTitle ?? category;
 // Preset-only categories (recipes on the game demo) build no list page — the
 // breadcrumb category crumb renders as plain text there. Forks whose
 // navigation includes the category get the full link.
