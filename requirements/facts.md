@@ -1,7 +1,7 @@
 # CALAMITY（Roblox · JJK 咒术题材 RPG）事实来源表
 
-- 抓取日期：**2026-12-23**（北京时间 UTC+8）。下文若写 2026-12-18，表示该条仍是 12-18 快照，本次未重测。
-- 本次复核窗口：2026-12-23 约 10:23–10:30 UTC+8。实时在线、访问量会随读取时刻变化。
+- 抓取日期：**2026-12-24**（北京时间 UTC+8）。下文若写 2026-12-18 或 2026-12-23，表示该条仍是当时快照，本次未重测。
+- 本次复核窗口：任务说明快照约 **2026-12-24 02:18 UTC / 10:18 UTC+8**；本仓库复读约 **2026-12-24 02:21–02:30 UTC**。实时在线、访问量会随读取时刻变化。
 - 消歧义：本表只针对 **Sushi Deluxe Studios 开发的 Roblox 咒术回战题材 RPG「CALAMITY [EARLY ACCESS]」**。以下同名对象**全部排除**：Terraria Calamity Mod、Auras of Calamity（Roblox 光环抽取游戏，有自己的 codes）、Calamity Island、Calamity Corp、Calamity's Ruin、Jujutsu Infinite / Jujutsu Zero 的「Calamity」更新、`@rblxCALAMITY` X 账号（实为另一个多人恐怖游戏「CALAMITY TESTING」）、以及 place 74265324610355「Calamity.」（Hario 群组的灾难生存游戏）。
 - 可信度标记：**[官方API]** = Roblox/Discord 官方接口直接读取；**[官方Trello]** = 已核验的官方 Trello 看板原文；**[二手]** = 粉丝站或第三方兑换码汇总；**[冲突]** = 来源之间不一致。
 - 红线：本表没有编造任何兑换码或数值；视频口播数值一律视为未验证素材。Trello 卡片上的掉率/概率按原文收录，不外推成未写出的数字。
@@ -12,50 +12,51 @@
 |---|---|---|---|
 | 当前主游戏页 | `CALAMITY [EARLY ACCESS] ` → https://www.roblox.com/games/113191753203169/CALAMITY | https://games.roblox.com/v1/games?universeIds=10771959469 | [官方API] |
 | Place ID / Universe ID | Place **113191753203169** / Universe **10771959469** | 同上 | [官方API] |
-| 开发者 | **Sushi Deluxe Studios**（群组 819859458，已认证，成员 **437,464**，2026-12-23 读取） | https://groups.roblox.com/v1/groups/819859458 | [官方API] |
+| 开发者 | **Sushi Deluxe Studios**（群组 819859458，已认证，成员 **443,472**，2026-12-24 读取） | https://groups.roblox.com/v1/groups/819859458 | [官方API] |
 | 类型 | RPG / Action RPG；服务器上限 15 人 | games API | [官方API] |
 | 创建时间 | 2026-10-19 18:37 UTC（北京时间 10-20 02:37） | games API | [官方API] |
-| 最近更新 | **2026-12-22 09:47:29 UTC**（**北京时间 12-22 17:47**） | games API `updated` | [官方API] |
+| 最近更新 | **2026-12-24 02:05:48.548 UTC**（**北京时间 12-24 10:05**）。此前一次记录是 `2026-12-22T09:47:29Z` | games API `updated` | [官方API] |
 | 官方简介 | 仅一句 **「John Calamity」**（无机制说明，无兑换码） | games API description | [官方API] |
-| 实时在线 | **28,552**（10:23 UTC+8）；稍后复读 **28,511** / **28,552**。任务说明中的 28,678 是更早一次 12-23 快照 | games API `playing` | [官方API] |
-| 访问量 / 收藏 | 约 **5,023,134–5,023,426** 访问 / **39,882–39,886** 收藏（同窗口多次读取）。群组游戏接口 `placeVisits` 同窗口为 **5,023,134**。任务说明中的 5,018,224 / 5,019,352 是更早一次 12-23 快照 | games API；https://games.roblox.com/v2/groups/819859458/games?accessFilter=Public&limit=50 | [官方API] |
-| 好评率 | **22,218 👍 / 2,329 👎 ≈ 90.5%**（2026-12-23） | https://games.roblox.com/v1/games/votes?universeIds=10771959469 | [官方API] |
-| 其他两个官方页面 | ① universe 10781936114 ② universe 10787103821。2026-12-23 games API 均返回 title unavailable / content restricted，playing 与 visits 为 0 | universe 映射 API | [官方API] |
-| Early Access 通行证价格 | **主页面 400 Robux**，仍在售。Private Server **100 Robux**。Colored Black Flash **150 Robux**（描述：黑闪改成咒力颜色，可在 Store 开关；未承诺加伤害） | https://apis.roblox.com/game-passes/v1/universes/10771959469/game-passes?passView=Full | [官方API] |
-| 另外两个 universe 的 EA 通行证 | 2026-12-23：`isForSale: false`，`price: null`。12-18 记录的 800 Robux 已不能当作现价 | 对应 universe 的 game-passes API | [官方API] |
-| 徽章 | 三个 universe 的公开徽章接口均返回 **0 个徽章** | https://badges.roblox.com/v1/universes/<id>/badges | [官方API] |
-| 虚拟活动 | 主 universe 返回空列表 | https://apis.roblox.com/virtual-events/v1/universes/10771959469/virtual-events | [官方API] |
+| 实时在线 | 任务说明快照约 **30,024**（约 02:18 UTC）。本仓库稍后复读 **29,866** | games API `playing` | [官方API] |
+| 访问量 / 收藏 | 任务说明快照约 **6,436,663** 访问。本仓库稍后复读约 **6,439,461** 访问 / **46,212** 收藏 | games API | [官方API] |
+| 好评率 | **26,744 👍 / 2,909 👎 ≈ 90.2%**（2026-12-24 复读） | https://games.roblox.com/v1/games/votes?universeIds=10771959469 | [官方API] |
+| 其他两个官方页面 | ① universe 10781936114 ② universe 10787103821。2026-12-24 games API 均返回 title unavailable / content restricted，playing 与 visits 为 0 | universe 映射 API | [官方API] |
+| Early Access 通行证价格 | **主页面 400 Robux**，仍在售（`isForSale: true`）。Private Server **100 Robux**。Colored Black Flash **150 Robux**（描述：黑闪改成咒力颜色，可在 Store 开关；未承诺加伤害）。三张通行证 2026-12-24 均为 `isForSale: true` | https://apis.roblox.com/game-passes/v1/universes/10771959469/game-passes?passView=Full | [官方API] |
+| 另外两个 universe 的 EA 通行证 | 2026-12-23：`isForSale: false`，`price: null`。12-18 记录的 800 Robux 已不能当作现价。本次未重读这两张通行证 | 对应 universe 的 game-passes API | [官方API] |
+| 徽章 | 主 universe 公开徽章接口返回 **0 个徽章**（2026-12-24） | https://badges.roblox.com/v1/universes/10771959469/badges | [官方API] |
+| 虚拟活动 | 主 universe 返回空列表（2026-12-24） | https://apis.roblox.com/virtual-events/v1/universes/10771959469/virtual-events | [官方API] |
 | Early Access 日期 | 2026-12-16 | 12-18 通行证文字「available December 16th」 | [官方API 文字 + 二手] |
 | 正式公测 | 「EA 后约一周」只有 1 位创作者（Sentra）说法，官方未公布 | https://robloxcalamity.org/release-date/ | [二手·单一来源] |
-| 官方 Discord | **https://discord.gg/calamitygame**，服务器名 CALAMITY，「the #1 roblox jjk game」，**153,447 成员 / 63,745 在线**（2026-12-23 10:23 UTC+8） | https://discord.com/api/v10/invites/calamitygame?with_counts=true ；官方 Trello `Discord & Game Link` 卡片 | [官方API] + [官方Trello] |
-| 官方 Support Discord | Trello 卡片列出 **https://discord.gg/k3qHKnpX8Q**，说明为 support / questions / reports / assistance。2026-12-23 Discord invite API 返回 **Invite is expired**（code 50270）。正文可记录该 URL 来自官方 Trello，但不得写成当前仍可加入 | Trello 卡片；https://discord.com/api/v10/invites/k3qHKnpX8Q?with_counts=true | [官方Trello]；邀请状态 [官方API] **[冲突/失效]** |
-| 官方 Trello | **https://trello.com/b/K8NvypWm/calamity-official**。看板名 `Calamity Official`，描述 `Official Trello for the calamity Roblox game`，`dateLastActivity` **2026-12-22T23:46:32.644Z**。`Discord & Game Link` 卡片链到主 Discord、Support Discord、群组 `https://www.roblox.com/communities/819859458/Sushi-Deluxe-Studios#!/about`、游戏页 | https://trello.com/b/K8NvypWm.json | [官方Trello] |
+| 官方 Discord | **https://discord.gg/calamitygame**，服务器名 CALAMITY，「the #1 roblox jjk game」，**162,662 成员 / 68,816 在线**（2026-12-24 复读） | https://discord.com/api/v10/invites/calamitygame?with_counts=true ；官方 Trello `Discord & Game Link` 卡片 | [官方API] + [官方Trello] |
+| 官方 Support Discord | Trello 卡片列出 **https://discord.gg/k3qHKnpX8Q**，说明为 support / questions / reports / assistance。2026-12-23 Discord invite API 返回 **Invite is expired**（code 50270）。2026-12-24 再读该 invite API 返回 **404**。正文可记录该 URL 来自官方 Trello，但不得写成当前仍可加入 | Trello 卡片；https://discord.com/api/v10/invites/k3qHKnpX8Q?with_counts=true | [官方Trello]；邀请状态 [官方API] **[冲突/失效]** |
+| 官方 Trello | **https://trello.com/b/K8NvypWm/calamity-official**。看板名 `Calamity Official`，描述 `Official Trello for the calamity Roblox game`，`dateLastActivity` **2026-12-23T21:57:02.120Z**（Sukuna's Vessel 卡片更新时刻）。`Discord & Game Link` 卡片链到主 Discord、Support Discord、群组 `https://www.roblox.com/communities/819859458/Sushi-Deluxe-Studios#!/about`、游戏页 | https://trello.com/b/K8NvypWm.json | [官方Trello] |
 | Fandom | roblox-calamity.fandom.com 已关闭（粉丝站 12-15 记录） | https://robloxcalamity.org/wiki/ | [二手] |
 | Reddit / TikTok | r/Calamity_Roblox；TikTok @calamityrblx | 12-18 粉丝站记录，本次未重测 | [二手] |
 
-群组游戏接口里主 universe 的 `updated` 字段仍显示 `2026-12-17T04:23:45.243Z`，与 games API 的 `2026-12-22T09:47:29.158Z` 不一致。最近更新以 games API 为准。
+游戏仍处于 **Paid Early Access**。Early Access 通行证 `updated` 字段为 `2026-12-24T02:04:52.291Z`，与 games API 的本次 `updated` 同一窗口。
 
 ## 2. 兑换码（Codes）
 
 | 核查来源 | 日期 | 结论 |
 |---|---|---|
-| Destructoid https://www.destructoid.com/calamity-codes/ | Updated December 22, 2026；本仓库 2026-12-23 复读 | 无活跃码、无过期码；「We haven't found a CALAMITY code system just yet」 |
-| Beebom https://beebom.com/calamity-codes/ | Updated December 22, 2026；本仓库 2026-12-23 复读 | 「the game doesn't have a code redemption system at the moment」；无码 |
-| Pro Game Guides https://progameguides.com/roblox/calamity-codes/ | 页面仍标注 Updated December 18, 2026（正文写 12-17）；本仓库 2026-12-23 复读 | 「no confirmed active CALAMITY codes」；「no active or expired codes」 |
-| calamitycodes.com https://calamitycodes.com/ | Last checked December 22, 2026, 03:20 UTC；本仓库 2026-12-23 复读 | 「0 working codes」。该站兑换步骤含未确认的「Codes button」猜测，**不得抄进本 wiki** |
-| 官方 Trello https://trello.com/b/K8NvypWm/calamity-official | 2026-12-23 读取看板 JSON，250 张未关闭卡片 | 卡片名与描述中 **0** 处提及 codes / redeem / promo |
-| Roblox 官页简介 | 2026-12-23 | 只有「John Calamity」，无码 |
+| Destructoid https://www.destructoid.com/calamity-codes/ | Updated December 23, 2026；本仓库 2026-12-24 复读 | 无活跃码、无过期码；「We haven't found a CALAMITY code system just yet」 |
+| Beebom https://beebom.com/calamity-codes/ | Updated December 22, 2026；本仓库 2026-12-24 复读 | 「the game doesn't have a code redemption system at the moment」；无码 |
+| Pro Game Guides https://progameguides.com/roblox/calamity-codes/ | 页面仍标注 Updated December 18, 2026（正文写 12-17）；本仓库 2026-12-24 复读 | 「no confirmed active CALAMITY codes」；「no active or expired codes」 |
+| calamitycodes.com https://calamitycodes.com/ | Last checked December 23, 2026, 03:48 UTC；本仓库 2026-12-24 复读 | 「0 working codes」。该站兑换步骤含未确认的「Codes button」猜测，**不得抄进本 wiki** |
+| robloxcalamity.org https://robloxcalamity.org/codes/ | 页面仍写 checked December 15, 2026；本仓库 2026-12-24 复读 | 「0 Calamity codes listed」。该站数字整体停在 12-15，只作「仍无码」旁证，不作现价或现人数来源 |
+| 官方 Trello https://trello.com/b/K8NvypWm/calamity-official | 2026-12-24 读取看板 JSON，250 张未关闭卡片 | 卡片名与描述中 **0** 处提及 codes / redeem / promo |
+| Roblox 官页简介 | 2026-12-24 | 只有「John Calamity」，无码 |
 | MrGuider / BloxArchive / calamitygame.wiki | 仍为 2026-12-18 记录，本次未重抓页面 | 当时均为无有效码 |
 
 **结论：可核验的 Active Codes = 0 个；Expired Codes = 0 个；游戏内兑换入口 = 未确认。**
 
 - 易混码：TheReturn、Summer2026、Sorry4TheWait 属于 **Auras of Calamity**，在本游戏无效。
 - 兑换步骤：目前只能写「尚未确认兑换入口」，**不得**照抄通用 Settings 步骤，也不得抄 calamitycodes.com 的未确认按钮猜测。
-- codes 页策略：`codes:` 数组留空；最后核查日期 **2026-12-23**；官方等待渠道写主 Discord + 已核验官方 Trello。Support Discord 只作为 Trello 列出的 URL，并注明 12-23 邀请接口返回过期。
+- codes 页策略：`codes:` 数组留空；最后核查日期 **2026-12-24**；官方等待渠道写主 Discord + 已核验官方 Trello。Support Discord 只作为 Trello 列出的 URL，并注明 12-23 邀请过期、12-24 邀请接口 404。
 
 ## 3. 2026-12-22 官方 Trello Changelogs（原文）
 
-来源：官方 Trello 卡片 `Changelogs`，`dateLastActivity` `2026-12-22T13:45:53.606Z`。以下为卡片原文，不补数值。
+来源：官方 Trello 卡片 `Changelogs`，`dateLastActivity` `2026-12-22T13:45:53.606Z`。2026-12-24 复读，卡片未再改。以下为卡片原文，不补数值。
 
 **[Cursed Spirit Manipulation]:**
 - got a new skill and better visuals
@@ -88,9 +89,9 @@
 - settings scroll all the way now
 - parties now work on controller
 
-说明：更新日志写的是 `Technique Extinguishment`；技巧列表卡片名是 `Cursed Technique Extinguishment`。World Cutting Slash 只出现在这条 changelog，技巧列表未把它写成独立术式，正文不得擅自归到 Shrine 或其他术式。
+说明：更新日志写的是 `Technique Extinguishment`；技巧列表卡片名是 `Cursed Technique Extinguishment`。World Cutting Slash 只出现在这条 changelog，技巧列表未把它写成独立术式，正文不得擅自归到 Shrine 或其他术式。2026-12-24 的 games API `updated` 已跳到 12-24 02:05 UTC，但 Changelogs 卡片仍停在 12-22，**不得**把 12-24 的 API 时间戳写成一份新的 patch notes。
 
-## 4. 官方 Trello 其他 2026-12-22 可核验摘要
+## 4. 官方 Trello 其他可核验摘要
 
 可信度：以下名单来自官方看板公开 JSON，属于 **[官方Trello]**。列表标题带 `(WIP)` 的，按看板自己的未完成标记处理。卡片描述若只有图片、没有文字配方，正文只写名称，不编材料数量。
 
@@ -119,7 +120,7 @@
 - 制作卡片描述目前是 `image.webp`，**没有文字材料表**。不得从截图臆造配方。
 - 12-18 展示名单里的 Dagger、Dual Pistols、Sukuna's Dagger 未出现在这张 CRAFTING 武器名单。两份名单来源不同，不要合并成“官方完整武器库”。
 
-### 4.3 SPECIALS（`Sukuna's Vessel (0.25%)` 于 2026-12-22 更新）
+### 4.3 SPECIALS（`Sukuna's Vessel (0.25%)` 于 2026-12-23T21:57:02Z 更新）
 
 | 稀有度 | 卡片概率 | 特质 |
 |---|---|---|
@@ -129,7 +130,13 @@
 | Uncommon | 25% | Curtain Call、Vendetta、Emotional，各 8.33% |
 | Common | 30% | Onguard、Calm、None，各 10% |
 
-Sukuna's Vessel 卡片原文要点（照录，不改写数值）：At 20% health, wake Sukuna once every 15 minutes；cursed energy, RCT efficiency and half your health come back（卡片拼写为 bock）；a third bar holds his Shrine，Shrine stronger with every finger，heal 75% hp at 20 fingers。Shrine users get no third bar, and their Shrine deals 1.5% more damage for each finger, up to 30% at 20。Locks you out of the NO CURSED ENERGY path。
+Sukuna's Vessel 卡片 2026-12-23 新增置顶机制原文（照录）：
+
+> **You start with no shrine moves and get them with the more fingers you eat.** (1-3% chance drop for every boss if you possess the special)
+
+其余卡片原文要点（照录，不改写数值）：At 20% health, wake Sukuna once every 15 minutes；cursed energy, RCT efficiency and half your health come back（卡片拼写为 bock）；a third bar holds his Shrine，Shrine stronger with every finger you eat and heal 75% hp at 20 fingers。Shrine users get no third bar, and their Shrine deals 1.5% more damage for each finger, up to 30% at 20。Locks you out of the NO CURSED ENERGY path。
+
+正文可写：持有该 Special 时，每个 boss 有 1-3% 几率掉手指；开局没有 shrine moves，吃的手指越多才逐步获得。不得把 1-3% 外推成具体掉落表，也不得编造手指上限以外的数字。卡片已写 20 fingers。
 
 Six Eyes 卡片：Everything costs 40%（Perma Death 60%）less cursed energy；Sense 远 100%（Perma Death 150%）。Locks you into the GOJO clan and out of the NO CURSED ENERGY path。
 
@@ -142,6 +149,61 @@ Six Eyes 卡片：Everything costs 40%（Perma Death 60%）less cursed energy；
 
 这些是看板原文。12-22 changelog 只说 heavenly restriction parry window nerfed a bit，没有给出新的帧数或百分比。
 
+### 4.5 Character Creation 卡片（官方点数上限）
+
+Trello `Character Creation` 卡片（`dateLastActivity` `2026-12-21T22:12:56.231Z`）原文要点：
+
+- Special、CE Color、Race 随机。
+- 你有 **20 (Up to 30 with flaws)** 点，用于 Clans、Path、Technique、Perks。
+- 除 appearance 外，选择后锁定，直到 wipe。
+
+这与 12-18 粉丝整理的「20 点、九步创建」相容，并补上官方写明的 flaws 上限：最多到 30 点。
+
+### 4.6 PERKS（17 张，16 张于 2026-12-23T18:29–18:35Z 更新/加入，`WAITS FOR IT` 为 2026-12-21）
+
+效果与点数均照录官方卡片。斜体风味句不进机制表。`WAITS FOR IT` 的 Additional Notes 写的是 **N/A.**，不得补一个猜测点数。
+
+| 名称 | 点数 | 效果（官方原文要点） | 卡片时间 |
+|---|---|---|---|
+| SOMEONE'S WATCHING | Cost 1 Points | When something starts a fight with you, you can see it through walls for 4 seconds. | 2026-12-23T18:29:33Z |
+| EATS ANYTHING | Cost 1 Points | You get hungry twice as slowly. Every meal restores 15% of your health. | 2026-12-23T18:29:44Z |
+| LEARNS THE HARD WAY | Cost 2 Points | Defeating an opponent above your own grade grants 60% more EXP. | 2026-12-23T18:31:32Z |
+| SURPRISINGLY FAST WALKER | Cost 2 Points | Increases walking speed by 40%. | 2026-12-23T18:31:47Z |
+| FEELING LUCKY | Cost 2 Points | There is a chance for a fight to start favorably, increasing your damage by 20% and restoring half of your cursed energy. There is also a chance for a fight to start unfavorably, reducing your damage by 10%. | 2026-12-23T18:32:03Z |
+| 50 METERS IN 3 SECONDS | Cost 2 Points | The first moments of sprinting are 25% faster and consume no stamina. Stop sprinting for a short period to recharge this effect. | 2026-12-23T18:32:17Z |
+| WORKS FOR MONEY | Cost 2 Points | Defeating curses and curse users rewards you with money. The reward depends on the opponent's grade. Rewards range from ¥60 to ¥700. | 2026-12-23T18:32:32Z |
+| MY BEST FRIEND | Cost 2 Points | While near a party member, both of you deal 8% more damage. | 2026-12-23T18:32:47Z |
+| HAVING FUN NOW | Cost 3 Points | Adrenaline activates at 40% health instead of 25%. While Adrenaline is active, you deal 15% more damage. | 2026-12-23T18:33:15Z |
+| NEVER QUITE EMPTY | Cost 3 Points | When your cursed energy drops below 10% during combat, instantly restores 25%. Cooldown: 60 seconds. | 2026-12-23T18:34:00Z |
+| WAITS FOR IT | N/A | Hold your guard for a moment without getting hit. The next attack against your guard consumes no posture. | 2026-12-21T15:02:09Z |
+| SEVEN TO THREE | Cost 3 Points | Every seventh hit landed with your fists or weapon deals 60% more damage. | 2026-12-23T18:34:16Z |
+| GORILLA BUILD | Cost 4 Points | Increases maximum health by 15%. Reduces knockback distance by 50%. Reduces sprint speed by 5%. | 2026-12-23T18:34:32Z |
+| TOO STUBBORN TO FLINCH | Cost 4 Points | After getting hit three times in a row, your next hit cannot stun or knock you back. Cooldown: 8 seconds. | 2026-12-23T18:34:48Z |
+| SAVES THE BIG ONE | Cost 4 Points | Avoid using your technique during combat for a short period. Your next technique becomes free and deals 30% more damage. | 2026-12-23T18:35:04Z |
+| WON'T STAY DOWN | Cost 5 Points | Once per life, a lethal hit will not defeat you. Become invulnerable briefly and recover up to 25% health. | 2026-12-23T18:35:22Z |
+| LATE PUNCH | Cost 5 Points | Every fourth hit is followed by a delayed strike. The delayed strike lands half a second later and deals 50% of the original hit's damage. | 2026-12-23T18:35:34Z |
+
+### 4.7 FLAWS（16 张，全部于 2026-12-23T18:35–18:39Z 更新）
+
+| 名称 | 点数 | 效果（官方原文要点） | 卡片时间 |
+|---|---|---|---|
+| BORED BY WEAKLINGS | Gives 1 Point | Defeating opponents below your own grade grants only one-third of the EXP. All other EXP gains are reduced by 10%. | 2026-12-23T18:35:56Z |
+| USELESS WHEN HUNGRY | Gives 1 Point | You get hungry 50% faster. Below half hunger, you deal 15% less damage. | 2026-12-23T18:36:05Z |
+| LOST YOUR GLASSES | Gives 1 Point | Without glasses equipped, your Sense (J) has only one-third of its normal range. | 2026-12-23T18:36:19Z |
+| INFAMOUS | Gives 1 Point | You lose standing with clans twice as fast. You earn standing with clans only half as fast. | 2026-12-23T18:36:34Z |
+| OUT OF BREATH | Gives 2 Point | Reduces stamina by 15%. When your stamina runs out, you cannot sprint or dash for 4 seconds. | 2026-12-23T18:37:06Z |
+| OLD WOUNDS REOPEN | Gives 2 Point | Any hit that removes at least 8% of your health causes bleeding. Bleeding deals 30% more damage to you. | 2026-12-23T18:37:16Z |
+| CURSES LOVE YOU | Gives 2 Point | Curses and curse users detect you from twice the usual distance. They prioritize attacking you over other targets. | 2026-12-23T18:37:30Z |
+| OWES MEI MEI | Gives 2 Point | 25% of all yen you earn goes directly to Mei Mei. | 2026-12-23T18:37:42Z |
+| ALWAYS LATE | Gives 3 Point | Reduces sprint speed by 15%. Your dash cooldown takes 35% longer to recover. | 2026-12-23T18:37:59Z |
+| LEAKS CURSED ENERGY | Gives 3 Point | When your cursed energy is above 50%, you lose 1.5% of it every second. Curses and curse users can detect you from 50% farther away. | 2026-12-23T18:38:11Z |
+| SLOPPY GUARD | Gives 3 Point | The first hit against your guard after raising it deals 2.5 times the usual posture damage. | 2026-12-23T18:38:27Z |
+| BURNS IN THE SUN | Gives 4 Point | While outside during daylight, you take 25% more damage from hits. Being inside a Veil prevents this effect. | 2026-12-23T18:38:48Z |
+| GLASS JAW | Gives 4 Point | You take 10% more damage from all hits. Heavy hits leave you slowed and unable to sprint for 2.5 seconds. | 2026-12-23T18:39:00Z |
+| SPARKLESS | Gives 4 Point | You can never land a Black Flash. | 2026-12-23T18:39:11Z |
+| BURNS OUT | Gives 4 Point | Using your technique 3 times within 8 seconds causes it to burn out. Your technique becomes unavailable for 5 seconds. | 2026-12-23T18:39:21Z |
+| CAN'T FINISH IT | Gives 4 Point | When a person falls below 40% health, your hits against them deal 35% less damage. This effect does not apply to curses. | 2026-12-23T18:39:28Z |
+
 ## 5. 核心机制与数据（12-18 粉丝整理，除非上节已用 Trello 覆盖）
 
 来源：https://robloxcalamity.org/cursed-techniques/ 、/clans/ 、/bosses/ 、/builds/ 、/weapons/ 、/binding-vows/ 、/skill-tree/ 、/how-to-play/ 、/quests/ 、/updates/ ；交叉核对 https://calamitygame.wiki/techniques/ 、/clans/ 。官方 Trello 的 TECHNIQUES 列表标题仍带 WIP，且多数卡片没有点数，**不能用它替换 12-18 的点数表**。
@@ -149,6 +211,7 @@ Six Eyes 卡片：Everything costs 40%（Perma Death 60%）less cursed energy；
 ### 5.1 角色创建（20 点 build points；九步：Life, Special, Appearance, Clan, Path, Technique, Perks, Flaws, Confirm）
 - 生命规则：Infinite lives（死亡保留）/ Permadeath（3 条命、双倍经验，命用完角色删除）。
 - Special：一次免费特质抽取。概率现以官方 Trello SPECIALS 为准（见 §4.3）。
+- 官方 Character Creation 卡片写明 20 点，flaws 最多可到 30 点（见 §4.5）。Perks / Flaws 全表见 §4.6–§4.7。
 
 ### 5.2 术式 Cursed Techniques（12 个，创建时自选，不抽卡；两个粉丝站价格一致）
 
@@ -171,6 +234,7 @@ Six Eyes 卡片：Everything costs 40%（Perma Death 60%）less cursed energy；
 - Ten Shadows 需逐个驯服式神：Rabbit Escape、Toad、Nue、Great Serpent、Ox、Max Elephant、Round Deer、Tiger Funeral、Mahoraga；Mizurri 称 12 月更新削弱了 Mahoraga（仍是单一创作者报告，12-22 changelog 未点名 Mahoraga）。
 - 领域：Unlimited/Infinite Void（Limitless）、Malevolent Shrine（Shrine）、Mutual Authentic Love（Copy）等。
 - 12-22 官方补丁只确认：CSM 新技能与更好视觉；Technique Extinguishment 多项重做/修复，且 cursed energy lock 会取消 Ten Shadows、vows、buffs。没有新的点数或伤害数字。
+- Sukuna's Vessel 与 Shrine 术式不是同一件事。Vessel 是 Special；持有 Vessel 时开局没有 shrine moves，要靠吃手指解锁（见 §4.3）。Shrine 术式用户没有第三条 bar，手指改为给 Shrine 加伤害。
 
 ### 5.3 家族 Clans（10 项）与路径 Paths
 - No Lineage 免费（+10% EXP）；Fujiwara / Sugawara / Okkotsu / Itadori / Kugisaki / Fushiguro 各 2 点；Kamo 5 点；Gojo、Zen'in 各 6 点。
@@ -180,18 +244,18 @@ Six Eyes 卡片：Everything costs 40%（Perma Death 60%）less cursed energy；
 ### 5.4 成长
 - 每 curse level：+2 curse points、+17 stat points，每 10 级额外 +6 curse points。
 - 升级：攒 grade XP → 找不低于目标等级的术师切磋拿 vouch → 手机（N）Jujutsu Tech 打卡考核。grade XP：4→3 600、3→2 1,800、2→1 4,200、1→Special 16,000（单一来源）。属性上限：Grade 4 为 50、Grade 3 为 100、Grade 2 为 150（Zentii）。
-- 神社 Shrine：Statistics / Skill Tree / Vows / 快速传送。
+- 神社 Shrine：Statistics / Skill Tree / Vows / 快速传送。Sukuna's Vessel 卡片里的 “third bar holds his Shrine” 是该 Special 的第三条槽，不是城里那座升级神社。
 - 束缚 Binding Vows：付出换 links。12-22 changelog：fixed old vows；Technique Extinguishment 的 cursed energy lock 现在会取消 vows。
 
 ### 5.5 武器
 12-18 展示名：Katana、Dagger、Dual Pistols、Bow、Tanto、Glock、Soul Split Katana、Inverted Spear of Heaven、Playful Cloud、Sukuna's Dagger；Kamutoke 卡片数值仍是当时的屏幕读数（伤害 8.4、速度 1.8/秒、距离 8.5 studs、破防 74、重击 22），本次未重读游戏内卡片。多数角色最多带 2 把武器（粉丝来源）。官方 CRAFTING 武器名单见 §4.2。12-22：quick use menu 重做；战斗中食物不能治疗；武器升级在存到其他栏位时被重置的问题已修。
 
 ### 5.6 PC 默认按键（二手，12-18）
-Shift 冲刺、Alt 滑铲、J 感知、F 格挡/弹反、Q 闪避、R 破防/处决、C 聚咒力、E 互动、N 手机、M 地图、H 技能树帮助、Backspace 离开神社。12-22 只补充了 Mobile / Controller 的界面与队伍修复，没有给出新的键位表。
+Shift 冲刺、Alt 滑铲、J 感知、F 格挡/弹反、Q 闪避、R 破防/处决、C 聚咒力、E 互动、N 手机、M 地图、H 技能树帮助、Backspace 离开神社。12-22 只补充了 Mobile / Controller 的界面与队伍修复，没有给出新的键位表。LOST YOUR GLASSES 卡片把 Sense 键写成 **J**，与这张二手表一致。
 
 ### 5.7 YouTube 热度（yt-dlp，12-18 读取，本次未重测）
 
-见 12-18 表。需求信号仍在，但播放量不是 12-23 的值。
+见 12-18 表。需求信号仍在，但播放量不是 12-24 的值。
 
 ## 6. Google Suggest 长尾子词（2026-12-18，本次未重测）
 

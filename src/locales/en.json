@@ -60,7 +60,7 @@
     "codesFaq": [
       {
         "question": "How do I redeem codes?",
-        "answer": "No redemption menu has been confirmed as of December 23, 2026. Do not follow generic settings-menu steps copied from other Roblox games. If a real menu is added, the codes pages here will show the exact steps."
+        "answer": "No redemption menu has been confirmed as of December 24, 2026. Do not follow generic settings-menu steps copied from other Roblox games. If a real menu is added, the codes pages here will show the exact steps."
       },
       {
         "question": "Why did a code from another site fail?",
@@ -72,7 +72,7 @@
       },
       {
         "question": "Do codes expire?",
-        "answer": "There is no confirmed active code and no confirmed expired code. An empty list is the checked result for December 23, 2026, not a missing section."
+        "answer": "There is no confirmed active code and no confirmed expired code. An empty list is the checked result for December 24, 2026, not a missing section."
       }
     ],
     "possiblyOutdated": "This guide was last checked on",
@@ -145,7 +145,7 @@
     },
     "guides": {
       "overviewTitle": "Guides",
-      "overviewDescription": "Beginner steps, technique builds, Heavenly Restriction, and a dated creator tier list for Early Access."
+      "overviewDescription": "Beginner steps, technique builds, Heavenly Restriction, official perks and flaws, and a dated creator tier list."
     },
     "items": {
       "overviewTitle": "Techniques and weapons",
@@ -153,7 +153,7 @@
     },
     "codes": {
       "overviewTitle": "Calamity Roblox Codes (December 2026) — Working List",
-      "overviewDescription": "Calamity Roblox codes checked December 23, 2026: none working, no free rewards, redeem menu unconfirmed. See which lookalike codes fail and why."
+      "overviewDescription": "Calamity Roblox codes checked December 24, 2026: none working, no free rewards, redeem menu unconfirmed. See which lookalike codes fail and why."
     }
   },
   "home": {
@@ -173,19 +173,20 @@
         { "label": "Weapons list", "href": "/items/weapons/" },
         { "label": "Ten Shadows guide", "href": "/guides/ten-shadows-mahoraga/" },
         { "label": "Heavenly Restriction build", "href": "/guides/heavenly-restriction-build/" },
-        { "label": "Best builds", "href": "/guides/best-builds/" }
+        { "label": "Best builds", "href": "/guides/best-builds/" },
+        { "label": "Perks and flaws", "href": "/guides/perks-and-flaws/" }
       ]
     },
     "closingCta": {
       "title": "Early Access is live",
-      "description": "The main experience costs 400 Robux as of December 23, 2026. Bookmark the codes page and recheck it after Discord or Trello announcements.",
+      "description": "The main experience costs 400 Robux as of December 24, 2026. Bookmark the codes page and recheck it after Discord or Trello announcements.",
       "primary": "Play on Roblox",
       "secondary": "Join Discord"
     },
     "hero": {
       "badge": "Early Access · December 2026",
       "title": "CALAMITY Roblox Wiki",
-      "description": "Codes, cursed technique tier list, weapons, and builds for the Jujutsu Kaisen Roblox RPG. No working codes as of December 23, 2026. Not the Terraria mod or Auras of Calamity.",
+      "description": "Codes, cursed technique tier list, weapons, and builds for the Jujutsu Kaisen Roblox RPG. No working codes as of December 24, 2026. Not the Terraria mod or Auras of Calamity.",
       "ctaPrimary": "Play on Roblox",
       "ctaSecondary": "Browse guides",
       "videoId": ""
@@ -226,7 +227,7 @@
     },
     "explore": {
       "title": "Explore",
-      "description": "Checked December 23, 2026. Mechanic numbers below are pre-Early Access community notes unless a row cites the official Trello.",
+      "description": "Checked December 24, 2026. Mechanic numbers below are pre-Early Access community notes unless a row cites the official Trello.",
       "modules": [
         {
           "order": 1,
@@ -237,7 +238,7 @@
           "highlights": [
             {
               "label": "None verified",
-              "detail": "Dec 22–23 checks found no active or expired code",
+              "detail": "Dec 24 checks found no active or expired code",
               "badge": "None"
             }
           ]
@@ -283,7 +284,7 @@
     },
     "faq": {
       "title": "FAQ",
-      "description": "Early Access facts checked on December 23, 2026",
+      "description": "Early Access facts checked on December 24, 2026",
       "items": [
         {
           "question": "Is this the Terraria Calamity mod?",
@@ -291,11 +292,11 @@
         },
         {
           "question": "Are there any working codes?",
-          "answer": "No. As of December 23, 2026 there are zero confirmed active codes and zero confirmed expired codes, and no redemption menu has been verified."
+          "answer": "No. As of December 24, 2026 there are zero confirmed active codes and zero confirmed expired codes, and no redemption menu has been verified."
         },
         {
           "question": "How much is Early Access?",
-          "answer": "The main game page's Early Access pass is 400 Robux. Two other official universes returned as content restricted on December 23, 2026. Full release timing is not an official date."
+          "answer": "The main game page's Early Access pass is 400 Robux. Two other official universes returned as content restricted on December 24, 2026. Full release timing is not an official date."
         }
       ]
     }
