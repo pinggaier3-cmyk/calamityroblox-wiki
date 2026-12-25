@@ -4,7 +4,7 @@
     "name": "CALAMITY Roblox Wiki",
     "shortName": "CAL Wiki",
     "description": "CALAMITY Roblox wiki for the Jujutsu Kaisen RPG. Codes status, cursed technique tier list, weapons list, and Ten Shadows plus Heavenly Restriction builds.",
-    "tagline": "Early Access Jujutsu Kaisen RPG on Roblox",
+    "tagline": "Closed Access Jujutsu Kaisen RPG on Roblox",
     "legalNotice": "CALAMITY Wiki is a fan-made site. Not affiliated with or endorsed by Sushi Deluxe Studios or Roblox."
   },
   "nav": {
@@ -60,7 +60,7 @@
     "codesFaq": [
       {
         "question": "How do I redeem codes?",
-        "answer": "No redemption menu has been confirmed as of December 24, 2026. Do not follow generic settings-menu steps copied from other Roblox games. If a real menu is added, the codes pages here will show the exact steps."
+        "answer": "No redemption menu has been confirmed as of December 25, 2026. Do not follow generic settings-menu steps copied from other Roblox games. If a real menu is added, the codes pages here will show the exact steps."
       },
       {
         "question": "Why did a code from another site fail?",
@@ -72,7 +72,7 @@
       },
       {
         "question": "Do codes expire?",
-        "answer": "There is no confirmed active code and no confirmed expired code. An empty list is the checked result for December 24, 2026, not a missing section."
+        "answer": "There is no confirmed active code and no confirmed expired code. An empty list is the checked result for December 25, 2026, not a missing section."
       }
     ],
     "possiblyOutdated": "This guide was last checked on",
@@ -141,7 +141,7 @@
   "overview": {
     "bosses": {
       "overviewTitle": "Bosses and raids",
-      "overviewDescription": "Raid bosses and field curses in the Early Access Jujutsu Kaisen RPG, with only the facts that have a source."
+      "overviewDescription": "Raid bosses and field curses in the Closed Access Jujutsu Kaisen RPG, with only the facts that have a source."
     },
     "guides": {
       "overviewTitle": "Guides",
@@ -153,7 +153,7 @@
     },
     "codes": {
       "overviewTitle": "Calamity Roblox Codes (December 2026) — Working List",
-      "overviewDescription": "Calamity Roblox codes checked December 24, 2026: none working, no free rewards, redeem menu unconfirmed. See which lookalike codes fail and why."
+      "overviewDescription": "Calamity Roblox codes checked December 25, 2026: none working, no free rewards, redeem menu unconfirmed. See which lookalike codes fail and why."
     }
   },
   "home": {
@@ -178,15 +178,15 @@
       ]
     },
     "closingCta": {
-      "title": "Early Access is live",
-      "description": "The main experience costs 400 Robux as of December 24, 2026. Bookmark the codes page and recheck it after Discord or Trello announcements.",
+      "title": "Early Access is closed",
+      "description": "Only players who already own Early Access can play as of December 25, 2026. The pass is no longer for sale. No official public release date has been posted.",
       "primary": "Play on Roblox",
       "secondary": "Join Discord"
     },
     "hero": {
-      "badge": "Early Access · December 2026",
+      "badge": "Closed Access · December 2026",
       "title": "CALAMITY Roblox Wiki",
-      "description": "Codes, cursed technique tier list, weapons, and builds for the Jujutsu Kaisen Roblox RPG. No working codes as of December 24, 2026. Not the Terraria mod or Auras of Calamity.",
+      "description": "Codes, cursed technique tier list, weapons, and builds for the Jujutsu Kaisen Roblox RPG. Early Access is closed. No working codes as of December 25, 2026.",
       "ctaPrimary": "Play on Roblox",
       "ctaSecondary": "Browse guides",
       "videoId": ""
@@ -227,7 +227,7 @@
     },
     "explore": {
       "title": "Explore",
-      "description": "Checked December 24, 2026. Mechanic numbers below are pre-Early Access community notes unless a row cites the official Trello.",
+      "description": "Checked December 25, 2026. Mechanic numbers below are pre-Early Access community notes unless a row cites the official Trello.",
       "modules": [
         {
           "order": 1,
@@ -238,7 +238,7 @@
           "highlights": [
             {
               "label": "None verified",
-              "detail": "Dec 24 checks found no active or expired code",
+              "detail": "Dec 25 checks found no active or expired code",
               "badge": "None"
             }
           ]
@@ -284,7 +284,7 @@
     },
     "faq": {
       "title": "FAQ",
-      "description": "Early Access facts checked on December 24, 2026",
+      "description": "Closed Access facts checked on December 25, 2026",
       "items": [
         {
           "question": "Is this the Terraria Calamity mod?",
@@ -292,11 +292,11 @@
         },
         {
           "question": "Are there any working codes?",
-          "answer": "No. As of December 24, 2026 there are zero confirmed active codes and zero confirmed expired codes, and no redemption menu has been verified."
+          "answer": "No. As of December 25, 2026 there are zero confirmed active codes and zero confirmed expired codes, and no redemption menu has been verified."
         },
         {
-          "question": "How much is Early Access?",
-          "answer": "The main game page's Early Access pass is 400 Robux. Two other official universes returned as content restricted on December 24, 2026. Full release timing is not an official date."
+          "question": "Can I still buy Early Access?",
+          "answer": "No. As of December 25, 2026 the Early Access pass is not for sale. The official description says only players who already have Early Access can play. No public release date is posted on the Roblox page or official Trello."
         }
       ]
     }

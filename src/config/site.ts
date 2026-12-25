@@ -75,7 +75,7 @@ export const site: SiteConfig = {
   description:
     'CALAMITY Roblox wiki for the Jujutsu Kaisen RPG. Codes status, cursed technique tier list, weapons list, and Ten Shadows plus Heavenly Restriction builds.',
   domain: 'calamityroblox.wiki',
-  tagline: 'Early Access Jujutsu Kaisen RPG on Roblox',
+  tagline: 'Closed Access Jujutsu Kaisen RPG on Roblox',
   legalNotice: 'CALAMITY Wiki is a fan-made site. Not affiliated with or endorsed by Sushi Deluxe Studios or Roblox.',
   // Set a real address if you run no social channels — the contact page
   // renders it as a mailto link.

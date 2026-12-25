@@ -1,6 +1,6 @@
 # CALAMITY Roblox Wiki
 
-Fan wiki for **CALAMITY**, the Jujutsu Kaisen Roblox RPG by Sushi Deluxe Studios. Canonical site: `https://calamityroblox.wiki`.
+Fan wiki for **CALAMITY**, the Jujutsu Kaisen Roblox RPG by Sushi Deluxe Studios. As of December 25, 2026 the official experience is Closed Access: only existing Early Access owners can play, and the Early Access pass is no longer for sale. Canonical site: `https://calamityroblox.wiki`.
 
 Day-one English pages (December 18, 2026): [codes](src/content/wiki/en/codes/calamity-codes.mdx) (none confirmed), [first hour](src/content/wiki/en/guides/beginner-guide.mdx), [techniques](src/content/wiki/en/items/cursed-techniques.mdx), [weapons](src/content/wiki/en/items/weapons.mdx), [tier list](src/content/wiki/en/guides/cursed-technique-tier-list.mdx). Facts live in [`requirements/facts.md`](requirements/facts.md). Ads stay off until keys are filled in `wrangler.toml`.
 
