@@ -1,61 +1,63 @@
 # CALAMITY（Roblox · JJK 咒术题材 RPG）事实来源表
 
-- 抓取日期：**2026-12-25**（北京时间 UTC+8）。下文若写 2026-12-18、2026-12-23 或 2026-12-24，表示该条仍是当时快照，本次未重测机制表。
-- 本次复核窗口：任务说明快照约 **2026-12-25 02:17 UTC / 10:17 UTC+8**；本仓库复读约 **2026-12-25 02:19–02:21 UTC**。实时在线、访问量、群组成员、Discord 人数会随读取时刻变化。
-- 消歧义：本表只针对 **Sushi Deluxe Studios 开发的 Roblox 咒术回战题材 RPG，当前官页标题为「CALAMITY [CLOSED ACCESS]」**（2026-12-24 及更早标题为「CALAMITY [EARLY ACCESS]」）。以下同名对象**全部排除**：Terraria Calamity Mod、Auras of Calamity（Roblox 光环抽取游戏，有自己的 codes）、Calamity Island、Calamity Corp、Calamity's Ruin、Jujutsu Infinite / Jujutsu Zero 的「Calamity」更新、`@rblxCALAMITY` X 账号（实为另一个多人恐怖游戏「CALAMITY TESTING」）、以及 place 74265324610355「Calamity.」（Hario 群组的灾难生存游戏）。搜索接口另返回 universe 10778109871「Calamity [Beta]」（place 90147069740870），**不是**本表主游戏。
+- 抓取日期：**2026-12-28**（北京时间 UTC+8）。下文若写 2026-12-18、2026-12-23、2026-12-24 或 2026-12-25，表示该条仍是当时快照，本次未重测机制表。
+- 本次复核窗口：任务说明快照约 **2026-12-28 02:15 UTC / 10:15 UTC+8**；本仓库复读约 **2026-12-28 02:16–02:17 UTC**。实时在线、访问量、群组成员、Discord 人数会随读取时刻变化。
+- 消歧义：本表只针对 **Sushi Deluxe Studios 开发的 Roblox 咒术回战题材 RPG，当前官页标题为「CALAMITY [RELEASE]」**（2026-12-25 标题为「CALAMITY [CLOSED ACCESS]」，2026-12-24 及更早标题为「CALAMITY [EARLY ACCESS]」）。以下同名对象**全部排除**：Terraria Calamity Mod、Auras of Calamity（Roblox 光环抽取游戏，有自己的 codes）、Calamity Island、Calamity Corp、Calamity's Ruin、Jujutsu Infinite / Jujutsu Zero 的「Calamity」更新、`@rblxCALAMITY` X 账号（实为另一个多人恐怖游戏「CALAMITY TESTING」）、以及 place 74265324610355「Calamity.」（Hario 群组的灾难生存游戏）。搜索接口另返回 universe 10778109871「Calamity [Beta]」（place 90147069740870），**不是**本表主游戏。
 - 可信度标记：**[官方API]** = Roblox/Discord 官方接口直接读取；**[官方Trello]** = 已核验的官方 Trello 看板原文；**[二手]** = 粉丝站或第三方兑换码汇总；**[冲突]** = 来源之间不一致。
-- 红线：本表没有编造任何兑换码或数值；视频口播数值一律视为未验证素材。Trello 卡片上的掉率/概率按原文收录，不外推成未写出的数字。
+- 红线：本表没有编造任何兑换码或数值；视频口播数值一律视为未验证素材。Trello 卡片上的掉率/概率按原文收录，不外推成未写出的数字。粉丝站写的「发售时承诺兑换码 / 补偿码」本次未在官方简介或官方 Trello 上核到原文，**不得**写成官方承诺。
 
 ## 1. 官方基础信息
 
 | 项目 | 值 | 来源 | 可信度 |
 |---|---|---|---|
-| 当前主游戏页 | `CALAMITY [CLOSED ACCESS] ` → https://www.roblox.com/games/113191753203169/CALAMITY 。2026-12-24 标题为 `CALAMITY [EARLY ACCESS] ` | 任务快照 games API；本仓库 2026-12-25 复读 `https://develop.roblox.com/v1/universes/10771959469` 的 `name` | [官方API] |
+| 当前主游戏页 | `CALAMITY [RELEASE] ` → https://www.roblox.com/games/113191753203169/CALAMITY 。2026-12-25 标题为 `CALAMITY [CLOSED ACCESS] `；2026-12-24 标题为 `CALAMITY [EARLY ACCESS] ` | 任务快照 games API；本仓库 2026-12-28 复读 `https://games.roblox.com/v1/games?universeIds=10771959469` 与 develop API `name` | [官方API] |
 | Place ID / Universe ID | Place **113191753203169** / Universe **10771959469** | https://apis.roblox.com/universes/v1/places/113191753203169/universe ；develop API `rootPlaceId` | [官方API] |
-| 开发者 | **Sushi Deluxe Studios**（群组 819859458，已认证）。任务快照成员 **449,343**。本仓库 2026-12-25 02:19 UTC 复读 **449,344**，02:20 UTC 再读 **449,345** | https://groups.roblox.com/v1/groups/819859458 | [官方API] |
-| 类型 | RPG / Action RPG；服务器上限 15 人 | 2026-12-24 games API；2026-12-25 公开服务器列表 `maxPlayers: 15` | [官方API] |
+| 开发者 | **Sushi Deluxe Studios**（群组 819859458，已认证）。任务快照成员 **455,431**。本仓库 2026-12-28 02:16 UTC 复读 **455,451** | https://groups.roblox.com/v1/groups/819859458 | [官方API] |
+| 类型 | RPG / Action RPG；服务器上限 15 人 | 2026-12-28 games API `genre_l1: RPG` / `genre_l2: Action RPG` / `maxPlayers: 15` | [官方API] |
 | 创建时间 | 2026-10-19 18:37 UTC（北京时间 10-20 02:37） | develop API `created` `2026-10-19T18:37:19.74Z` | [官方API] |
-| 最近更新 | 任务快照 games API `updated`：**2026-12-24T19:13:46.25Z**（**北京时间 12-25 03:13**）。此前一次记录是 `2026-12-24T02:05:48.548Z`。本仓库 2026-12-25 02:19 UTC 复读 develop API `updated` 为 **`2026-12-25T01:02:24.448Z`**（北京时间 12-25 09:02），晚于任务快照。公开 games API 本次返回 `isContentRestricted: true` / title unavailable，未能从该接口重读 `updated` | 任务快照 games API；本仓库 develop API | [官方API] |
-| 官方简介 | 已从「John Calamity」改为：`EARLY ACCESS IS CLOSED` / `Only players who already have early access can play right now. It can't be bought any more.` 无兑换码 | 任务快照 games API description；本仓库 develop API `description` 同文 | [官方API] |
-| 体验可见性 | develop API：`privacyType: Private`，`isActive: false`，`isArchived: false`。公开 games API 对 universe 10771959469 返回 content restricted。公开服务器列表仍能读到进行中的 Public 服 | https://develop.roblox.com/v1/universes/10771959469 ；games API；https://games.roblox.com/v1/games/113191753203169/servers/Public | [官方API] |
-| 实时在线 | 任务说明快照 **29**（约 02:17 UTC；Early Access 开放期间约 30,000）。本仓库未能从受限的 games API 重读 `playing`。02:19 UTC 公开服务器列表首页可见 4 个 Public 服、合计 7 人，该列表不是完整在线人数 | 任务快照 games API `playing`；本仓库 servers API | [官方API] |
-| 访问量 / 收藏 | 任务说明快照访问量 **7,552,208**。本仓库未能从受限的 games API 重读 visits / favoritedCount。12-24 复读收藏为 46,212，本次未重测收藏 | 任务快照 games API | [官方API] |
-| 好评率 | **30,832 👍 / 3,540 👎 ≈ 89.7%**（任务快照与本仓库 2026-12-25 复读一致） | https://games.roblox.com/v1/games/votes?universeIds=10771959469 | [官方API] |
-| 其他两个官方页面 | ① universe 10781936114 ② universe 10787103821。2026-12-25 games API 仍返回 title unavailable / content restricted，playing 与 visits 为 0 | universe 映射 API | [官方API] |
-| Early Access 通行证 | id **2130770337**，名称 `Early Access`。**`isForSale: false`，`price: null`**。`updated` **`2026-12-24T19:10:14.303Z`**（北京时间 12-25 03:10）。描述仍为 “Play Calamity during early access. Unlocks on your Roblox account.” 2026-12-24 该通行证为 400 Robux 且 `isForSale: true` | https://apis.roblox.com/game-passes/v1/universes/10771959469/game-passes?passView=Full ；https://apis.roblox.com/game-passes/v1/game-passes/2130770337/product-info | [官方API] |
-| 仍在售的通行证 | Private Server **100 Robux**（id 2127410442，`isForSale: true`）。Colored Black Flash **150 Robux**（id 2123562189，`isForSale: true`；描述：黑闪改成咒力颜色，可在 Store 开关；未承诺加伤害） | 同上 game-passes API | [官方API] |
+| 最近更新 | 任务快照与本仓库 2026-12-28 复读 games API `updated`：**2026-12-28T01:02:03.806Z**（**北京时间 12-28 09:02**）。develop API 同窗口 `updated` 为 **`2026-12-28T01:02:25.666Z`** | 任务快照 games API；本仓库 games API 与 develop API | [官方API] |
+| 官方简介 | 已从 Closed Access 两句改为：`CALAMITY is a Open World Voxel Jujutsu Kaisen Game.` / `💻 \| All Devices` / `Developed by Sushi Deluxe Studios`。无兑换码。原文语法按官方接口照录 | 任务快照 games API description；本仓库 games API 与 develop API `description` 同文 | [官方API] |
+| 体验可见性 | develop API：`privacyType: Public`，`isActive: true`，`isArchived: false`。公开 games API：`price: null`，`isContentRestricted: false` | https://develop.roblox.com/v1/universes/10771959469 ；games API | [官方API] |
+| 价格 / 准入 | **免费完整发售。** games API `price: null`。游戏已离开付费 Early Access / Closed Access | 任务快照与本仓库 2026-12-28 games API | [官方API] |
+| 实时在线 | 任务说明快照 **125,694**（约 02:15 UTC）。本仓库 2026-12-28 02:16 UTC 复读 **126,204** | 任务快照 games API `playing`；本仓库 games API | [官方API] |
+| 访问量 / 收藏 | 任务说明快照访问量 **8,023,442**。本仓库 2026-12-28 02:16 UTC 复读访问量 **8,036,055**、收藏 **55,389** | 任务快照 games API；本仓库 games API `visits` / `favoritedCount` | [官方API] |
+| 好评率 | 任务快照 **33,571 👍 / 3,691 👎 ≈ 90.1%**。本仓库 2026-12-28 02:16 UTC 复读 **33,610 👍 / 3,698 👎 ≈ 90.1%** | https://games.roblox.com/v1/games/votes?universeIds=10771959469 | [官方API] |
+| 其他两个官方页面 | ① universe 10781936114 ② universe 10787103821。2026-12-28 games API 仍返回 title unavailable / content restricted，playing 与 visits 为 0 | universe 映射 API | [官方API] |
+| Early Access 通行证 | id **2130770337**，名称 `Early Access`。**`isForSale: false`，`price: null`**。`updated` 仍为 **`2026-12-24T19:10:14.303Z`**。描述仍为 “Play Calamity during early access. Unlocks on your Roblox account.” | https://apis.roblox.com/game-passes/v1/universes/10771959469/game-passes?passView=Full&pageSize=50 | [官方API] |
+| 仍在售的通行证 | Private Server **100 Robux**（id 2127410442，`isForSale: true`）。Colored Black Flash **150 Robux**（id 2123562189，`isForSale: true`；描述：黑闪改成咒力颜色，可在 Store 开关；未承诺加伤害）。**新增** Emotes **99 Robux**（id **2133665145**，`isForSale: true`，`created` **`2026-12-26T21:11:56.13Z`**；描述：解锁 emote wheel，含舞蹈、姿势、坐下及其音乐，账号每个栏位可用） | 同上 game-passes API | [官方API] |
 | 另外两个 universe 的 EA 通行证 | 2026-12-23：`isForSale: false`，`price: null`。12-18 记录的 800 Robux 已不能当作现价。本次未重读这两张通行证 | 对应 universe 的 game-passes API | [官方API] |
-| 徽章 | 主 universe 公开徽章接口返回 **0 个徽章**（2026-12-25 复读） | https://badges.roblox.com/v1/universes/10771959469/badges | [官方API] |
-| 虚拟活动 | 主 universe 返回空列表（2026-12-25 复读） | https://apis.roblox.com/virtual-events/v1/universes/10771959469/virtual-events | [官方API] |
-| Early Access 日期 | 2026-12-16 开始付费 Early Access | 12-18 通行证文字「available December 16th」 | [官方API 文字 + 二手] |
-| 当前准入 | **Paid Early Access 已关闭。** 官方简介写明：只有已经拥有 early access 的玩家现在能玩，并且不能再购买。Roblox 官页与官方 Trello **均未公布**正式公测日期 | 官方简介；Trello `dateLastActivity` 未变 | [官方API] + [官方Trello] |
-| 正式公测 | 「EA 后约一周」只有 1 位创作者（Sentra）说法。2026-12-25 官方简介与官方 Trello 仍未公布公测日期。不得把任何未官宣日期写成官方事实 | https://robloxcalamity.org/release-date/ ；官方简介；官方 Trello | [二手·单一来源]；官方未公布 |
-| 官方 Discord | **https://discord.gg/calamitygame**，服务器名 CALAMITY，「the #1 roblox jjk game」。任务快照 **177,476 成员 / 63,781 在线**。本仓库 2026-12-25 复读 **177,493 成员 / 63,781 在线** | https://discord.com/api/v10/invites/calamitygame?with_counts=true ；官方 Trello `Discord & Game Link` 卡片 | [官方API] + [官方Trello] |
-| 官方 Support Discord | Trello 卡片列出 **https://discord.gg/k3qHKnpX8Q**，说明为 support / questions / reports / assistance。2026-12-23 Discord invite API 返回 **Invite is expired**（code 50270）。2026-12-24 再读返回 **404**。2026-12-25 再读返回 **Invite is expired**（code 50270）。正文可记录该 URL 来自官方 Trello，但不得写成当前仍可加入 | Trello 卡片；https://discord.com/api/v10/invites/k3qHKnpX8Q?with_counts=true | [官方Trello]；邀请状态 [官方API] **[冲突/失效]** |
-| 官方 Trello | **https://trello.com/b/K8NvypWm/calamity-official**。看板名 `Calamity Official`，描述 `Official Trello for the calamity Roblox game`，`dateLastActivity` **2026-12-23T21:57:02.120Z**（Sukuna's Vessel 卡片更新时刻，2026-12-25 未变）。任务说明记 249 张未关闭卡片；本仓库 2026-12-25 读取 JSON 为 **250** 张未关闭卡片、9 张已关闭。`Discord & Game Link` 卡片链到主 Discord、Support Discord、群组 `https://www.roblox.com/communities/819859458/Sushi-Deluxe-Studios#!/about`、游戏页。看板未写 Closed Access 或公测日期 | https://trello.com/b/K8NvypWm.json | [官方Trello] |
+| 徽章 | 主 universe 公开徽章接口返回 **0 个徽章**（2026-12-28 复读） | https://badges.roblox.com/v1/universes/10771959469/badges | [官方API] |
+| 虚拟活动 | 主 universe 返回空列表（2026-12-28 复读） | https://apis.roblox.com/virtual-events/v1/universes/10771959469/virtual-events | [官方API] |
+| Early Access 日期 | 2026-12-16 开始付费 Early Access。2026-12-25 进入 Closed Access | 12-18 通行证文字「available December 16th」；12-25 官方简介 | [官方API 文字 + 二手] |
+| 当前准入 | **免费完整发售已上线。** 官页标题 `CALAMITY [RELEASE]`，`price: null`，体验 `Public` / `isActive: true`。Early Access 通行证仍不可购买 | 官方 games API；develop API；game-passes API | [官方API] |
+| 正式公测时刻 | 官方 API 确认 2026-12-28 01:02 UTC 前后游戏已公开、免费、标题为 RELEASE。粉丝站 `robloxcalamity.wiki/release-date/`（Updated December 28, 2026）写免费发售于 **2026-12-27 20:00 EST / 2026-12-28 01:00 UTC** 开放，并称该时刻来自官方 release trailer。本仓库未独立重读该预告片，**精确到分钟的开放时刻按二手收录**，不得写成官方 API 原文 | 官方 API `updated`；https://robloxcalamity.wiki/release-date/ | [官方API] 确认已发售；精确时刻 [二手] |
+| 官方 Discord | **https://discord.gg/calamitygame**，服务器名 CALAMITY，「the #1 roblox jjk game」。本仓库 2026-12-28 复读 **199,270 成员 / 92,732 在线** | https://discord.com/api/v10/invites/calamitygame?with_counts=true ；官方 Trello `Discord & Game Link` 卡片 | [官方API] + [官方Trello] |
+| 官方 Support Discord | Trello 卡片列出 **https://discord.gg/k3qHKnpX8Q**，说明为 support / questions / reports / assistance。2026-12-23 Discord invite API 返回 **Invite is expired**（code 50270）。2026-12-24 再读返回 **404**。2026-12-25 再读返回 **Invite is expired**（code 50270）。2026-12-28 再读仍返回 **Invite is expired**（code 50270），HTTP 404。正文可记录该 URL 来自官方 Trello，但不得写成当前仍可加入 | Trello 卡片；https://discord.com/api/v10/invites/k3qHKnpX8Q?with_counts=true | [官方Trello]；邀请状态 [官方API] **[冲突/失效]** |
+| 官方 Trello | **https://trello.com/b/K8NvypWm/calamity-official**。看板名 `Calamity Official`，描述 `Official Trello for the calamity Roblox game`，`dateLastActivity` **2026-12-23T21:57:02.120Z**（Sukuna's Vessel 卡片更新时刻，2026-12-28 未变）。本仓库 2026-12-28 读取 JSON 为 **250** 张未关闭卡片、9 张已关闭。`Discord & Game Link` 卡片链到主 Discord、Support Discord、群组 `https://www.roblox.com/communities/819859458/Sushi-Deluxe-Studios#!/about`、游戏页。看板仍无 Codes 列表，也未写 RELEASE 标题 | https://trello.com/b/K8NvypWm.json | [官方Trello] |
 | Fandom | roblox-calamity.fandom.com 已关闭（粉丝站 12-15 记录） | https://robloxcalamity.org/wiki/ | [二手] |
 | Reddit / TikTok | r/Calamity_Roblox；TikTok @calamityrblx | 12-18 粉丝站记录，本次未重测 | [二手] |
 
-游戏当前为 **CALAMITY [CLOSED ACCESS]**。Paid Early Access 已关闭，Early Access 通行证不可购买。官方未公布免费公测日期。不得把 12-25 的 develop API 时间戳写成一份新的 patch notes：Trello Changelogs 卡片仍停在 12-22。
+游戏当前为 **CALAMITY [RELEASE]**，免费完整发售。Paid Early Access 与 Closed Access 均已结束，Early Access 通行证仍不可购买。不得把 12-28 的 API 时间戳写成一份新的 patch notes：Trello Changelogs 卡片仍停在 12-22。粉丝站列出的新首领、篮球场、Early Access 补偿道具等，本次未在官方 Trello 或官方简介核到，正文不得当作已验证机制。
 
 ## 2. 兑换码（Codes）
 
 | 核查来源 | 日期 | 结论 |
 |---|---|---|
-| Destructoid https://www.destructoid.com/calamity-codes/ | 任务说明：Updated December 23, 2026 口径仍无码。本仓库 2026-12-25 抓取被 Cloudflare 拦截，未能复读正文 | 以任务说明与 12-24 复读为准：无活跃码、无过期码。本次未能独立重读 |
-| Beebom https://beebom.com/calamity-codes/ | Updated December 22, 2026；本仓库 2026-12-25 复读 | 「the game doesn't have a code redemption system at the moment」；无码。该页仍写 “currently in early access mode”，准入状态以官方 API 为准，不采用该页旧状态 |
-| Pro Game Guides https://progameguides.com/roblox/calamity-codes/ | 任务说明：Updated December 24, 2026。本仓库 2026-12-25 抓取被 Cloudflare 拦截，未能复读正文 | 任务说明：仍为 0 active / 0 expired。本次未能独立重读 |
-| calamitycodes.com https://calamitycodes.com/ | Last checked December 24, 2026, 03:48 UTC；本仓库 2026-12-25 复读 | 「0 working codes」。页面仍写 paid Early Access / `CALAMITY [EARLY ACCESS]`，准入状态以官方 API 为准。该站兑换步骤含未确认的「Codes button」猜测，**不得抄进本 wiki** |
-| robloxcalamity.org https://robloxcalamity.org/codes/ | 页面仍写 checked December 15, 2026；本仓库 2026-12-25 复读 | 「0 Calamity codes listed」。该站数字整体停在 12-15，只作「仍无码」旁证，不作现价、现人数或当前准入来源 |
-| 官方 Trello https://trello.com/b/K8NvypWm/calamity-official | 2026-12-25 读取看板 JSON，250 张未关闭卡片；`dateLastActivity` 仍为 2026-12-23T21:57:02.120Z | 卡片名与描述中 **0** 处提及 codes / redeem / promo |
-| Roblox 官页简介 | 2026-12-25 | 「EARLY ACCESS IS CLOSED」两句，无码 |
+| Destructoid https://www.destructoid.com/calamity-codes/ | 任务说明：Updated December 27, 2026。本仓库 2026-12-28 用页面抓取读到 Updated December 27, 2026；curl 直连被 Cloudflare 拦截 | 「There are no active codes.」「There are no expired codes.」「We haven't found a CALAMITY code system just yet.」 |
+| Beebom https://beebom.com/calamity-codes/ | Updated December 25, 2026；本仓库 2026-12-28 复读 | 「the game doesn't have a code redemption system at the moment」；无码。该页仍写 “currently in early access mode”，准入状态以官方 API 为准，不采用该页旧状态 |
+| Pro Game Guides https://progameguides.com/roblox/calamity-codes/ | 任务说明：Updated December 25, 2026。本仓库 2026-12-28 页面抓取读到 Updated December 25, 2026；curl 直连被 Cloudflare 拦截 | 「There are currently no active or expired codes.」标题仍带 `[EARLY ACCESS]`，准入状态以官方 API 为准 |
+| calamitycodes.com https://calamitycodes.com/ | Last checked December 28, 2026, 02:09 UTC；本仓库 2026-12-28 复读 | 「0 working codes」。该站已写 full release is open。兑换步骤若仍含未确认按钮猜测，**不得抄进本 wiki** |
+| robloxcalamity.wiki https://robloxcalamity.wiki/codes/ | Updated December 28, 2026；本仓库 2026-12-28 复读 | 「No codes yet — checked December 28, 2026」。该页另写开发者曾承诺发售码与补偿码；本仓库未在官方简介或官方 Trello 核到该承诺原文，**不得**写成官方事实 |
+| robloxcalamity.org https://robloxcalamity.org/codes/ | 页面仍写 checked December 15, 2026；本仓库 2026-12-28 复读 | 「0 Calamity codes listed」。该站数字整体停在 12-15，只作「仍无码」旁证，不作现价、现人数或当前准入来源 |
+| 官方 Trello https://trello.com/b/K8NvypWm/calamity-official | 2026-12-28 读取看板 JSON，250 张未关闭卡片；`dateLastActivity` 仍为 2026-12-23T21:57:02.120Z | 卡片名与描述中 **0** 处提及 codes / redeem / promo |
+| Roblox 官页简介 | 2026-12-28 | 「CALAMITY is a Open World Voxel Jujutsu Kaisen Game.」等三行，无码 |
 | MrGuider / BloxArchive / calamitygame.wiki | 仍为 2026-12-18 记录，本次未重抓页面 | 当时均为无有效码 |
 
-**结论：可核验的 Active Codes = 0 个；Expired Codes = 0 个；游戏内兑换入口 = 未确认。** 2026-12-25 复核未发现新码。
+**结论：可核验的 Active Codes = 0 个；Expired Codes = 0 个；游戏内兑换入口 = 未确认。** 2026-12-28 复核未发现新码。完整发售上线本身不是兑换码。
 
 - 易混码：TheReturn、Summer2026、Sorry4TheWait 属于 **Auras of Calamity**，在本游戏无效。
 - 兑换步骤：目前只能写「尚未确认兑换入口」，**不得**照抄通用 Settings 步骤，也不得抄 calamitycodes.com 的未确认按钮猜测。
-- codes 页策略：`codes:` 数组留空；最后核查日期 **2026-12-25**；官方等待渠道写主 Discord + 已核验官方 Trello。Support Discord 只作为 Trello 列出的 URL，并注明 12-23 邀请过期、12-24 邀请接口 404、12-25 再次返回邀请过期。
+- codes 页策略：`codes:` 数组留空；最后核查日期 **2026-12-28**；官方等待渠道写主 Discord + 已核验官方 Trello。Support Discord 只作为 Trello 列出的 URL，并注明 12-23 邀请过期、12-24 邀请接口 404、12-25 再次返回邀请过期、12-28 仍返回邀请过期。
 
 ## 3. 2026-12-22 官方 Trello Changelogs（原文）
 
@@ -92,7 +94,7 @@
 - settings scroll all the way now
 - parties now work on controller
 
-说明：更新日志写的是 `Technique Extinguishment`；技巧列表卡片名是 `Cursed Technique Extinguishment`。World Cutting Slash 只出现在这条 changelog，技巧列表未把它写成独立术式，正文不得擅自归到 Shrine 或其他术式。2026-12-25 的官方接口时间戳已跳到 Closed Access 窗口，但 Changelogs 卡片仍停在 12-22，**不得**把 12-24 或 12-25 的 API 时间戳写成一份新的 patch notes。
+说明：更新日志写的是 `Technique Extinguishment`；技巧列表卡片名是 `Cursed Technique Extinguishment`。World Cutting Slash 只出现在这条 changelog，技巧列表未把它写成独立术式，正文不得擅自归到 Shrine 或其他术式。2026-12-28 的官方接口时间戳已跳到免费完整发售窗口，但 Changelogs 卡片仍停在 12-22，**不得**把 12-24、12-25 或 12-28 的 API 时间戳写成一份新的 patch notes。
 
 ## 4. 官方 Trello 其他可核验摘要
 

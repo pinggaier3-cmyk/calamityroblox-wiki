@@ -75,7 +75,7 @@ export const site: SiteConfig = {
   description:
     'CALAMITY Roblox wiki for the Jujutsu Kaisen RPG. Codes status, cursed technique tier list, weapons list, and Ten Shadows plus Heavenly Restriction builds.',
   domain: 'calamityroblox.wiki',
-  tagline: 'Closed Access Jujutsu Kaisen RPG on Roblox',
+  tagline: 'Free Full Release Jujutsu Kaisen RPG on Roblox',
   legalNotice: 'CALAMITY Wiki is a fan-made site. Not affiliated with or endorsed by Sushi Deluxe Studios or Roblox.',
   // Set a real address if you run no social channels — the contact page
   // renders it as a mailto link.
@@ -95,7 +95,7 @@ export const site: SiteConfig = {
     platform: 'Roblox',
     developer: 'Sushi Deluxe Studios',
     genre: 'Action RPG',
-    releaseDate: '2026-12-16',
+    releaseDate: '2026-12-28',
   },
   // og:image dims of the SHIPPED hero.webp — if you replace public/images/hero.webp,
   // update these in src/config/site.ts to match (wrong dims mis-crop share cards).
