@@ -1,61 +1,63 @@
 # CALAMITY（Roblox · JJK 咒术题材 RPG）事实来源表
 
-- 抓取日期：**2026-12-25**（北京时间 UTC+8）。下文若写 2026-12-18、2026-12-23 或 2026-12-24，表示该条仍是当时快照，本次未重测机制表。
-- 本次复核窗口：任务说明快照约 **2026-12-25 02:17 UTC / 10:17 UTC+8**；本仓库复读约 **2026-12-25 02:19–02:21 UTC**。实时在线、访问量、群组成员、Discord 人数会随读取时刻变化。
-- 消歧义：本表只针对 **Sushi Deluxe Studios 开发的 Roblox 咒术回战题材 RPG，当前官页标题为「CALAMITY [CLOSED ACCESS]」**（2026-12-24 及更早标题为「CALAMITY [EARLY ACCESS]」）。以下同名对象**全部排除**：Terraria Calamity Mod、Auras of Calamity（Roblox 光环抽取游戏，有自己的 codes）、Calamity Island、Calamity Corp、Calamity's Ruin、Jujutsu Infinite / Jujutsu Zero 的「Calamity」更新、`@rblxCALAMITY` X 账号（实为另一个多人恐怖游戏「CALAMITY TESTING」）、以及 place 74265324610355「Calamity.」（Hario 群组的灾难生存游戏）。搜索接口另返回 universe 10778109871「Calamity [Beta]」（place 90147069740870），**不是**本表主游戏。
+- 抓取日期：**2026-12-31**（北京时间 UTC+8）。下文若写 2026-12-18、2026-12-23、2026-12-24、2026-12-25 或 2026-12-28，表示该条仍是当时快照，本次未重测该机制表。
+- 本次复核窗口：任务说明快照约 **2026-12-31 02:18 UTC / 10:18 UTC+8**；本仓库复读约 **2026-12-31 02:22–02:23 UTC**。实时在线、访问量、群组成员、Discord 人数会随读取时刻变化。
+- 消歧义：本表只针对 **Sushi Deluxe Studios 开发的 Roblox 咒术回战题材 RPG，当前官页标题为「CALAMITY [RELEASE]」**（2026-12-25 标题为「CALAMITY [CLOSED ACCESS]」，2026-12-24 及更早标题为「CALAMITY [EARLY ACCESS]」）。以下同名对象**全部排除**：Terraria Calamity Mod、Auras of Calamity（Roblox 光环抽取游戏，有自己的 codes）、Calamity Island、Calamity Corp、Calamity's Ruin、Jujutsu Infinite / Jujutsu Zero 的「Calamity」更新、`@rblxCALAMITY` X 账号（实为另一个多人恐怖游戏「CALAMITY TESTING」）、以及 place 74265324610355「Calamity.」（Hario 群组的灾难生存游戏）。搜索接口另返回 universe 10778109871「Calamity [Beta]」（place 90147069740870），**不是**本表主游戏。
 - 可信度标记：**[官方API]** = Roblox/Discord 官方接口直接读取；**[官方Trello]** = 已核验的官方 Trello 看板原文；**[二手]** = 粉丝站或第三方兑换码汇总；**[冲突]** = 来源之间不一致。
-- 红线：本表没有编造任何兑换码或数值；视频口播数值一律视为未验证素材。Trello 卡片上的掉率/概率按原文收录，不外推成未写出的数字。
+- 红线：本表没有编造任何兑换码或数值；视频口播数值一律视为未验证素材。Trello 卡片上的掉率/概率按原文收录，不外推成未写出的数字。粉丝站写的「发售时承诺兑换码 / 补偿码」本次未在官方简介或官方 Trello 上核到原文，**不得**写成官方承诺。
 
 ## 1. 官方基础信息
 
 | 项目 | 值 | 来源 | 可信度 |
 |---|---|---|---|
-| 当前主游戏页 | `CALAMITY [CLOSED ACCESS] ` → https://www.roblox.com/games/113191753203169/CALAMITY 。2026-12-24 标题为 `CALAMITY [EARLY ACCESS] ` | 任务快照 games API；本仓库 2026-12-25 复读 `https://develop.roblox.com/v1/universes/10771959469` 的 `name` | [官方API] |
+| 当前主游戏页 | `CALAMITY [RELEASE] ` → https://www.roblox.com/games/113191753203169/CALAMITY 。2026-12-25 标题为 `CALAMITY [CLOSED ACCESS] `；2026-12-24 标题为 `CALAMITY [EARLY ACCESS] ` | 任务快照 games API；本仓库 2026-12-31 复读 `https://games.roblox.com/v1/games?universeIds=10771959469` 与 develop API `name` | [官方API] |
 | Place ID / Universe ID | Place **113191753203169** / Universe **10771959469** | https://apis.roblox.com/universes/v1/places/113191753203169/universe ；develop API `rootPlaceId` | [官方API] |
-| 开发者 | **Sushi Deluxe Studios**（群组 819859458，已认证）。任务快照成员 **449,343**。本仓库 2026-12-25 02:19 UTC 复读 **449,344**，02:20 UTC 再读 **449,345** | https://groups.roblox.com/v1/groups/819859458 | [官方API] |
-| 类型 | RPG / Action RPG；服务器上限 15 人 | 2026-12-24 games API；2026-12-25 公开服务器列表 `maxPlayers: 15` | [官方API] |
+| 开发者 | **Sushi Deluxe Studios**（群组 819859458，已认证）。任务快照成员 **1,045,755**（已过 100 万）。本仓库 2026-12-31 02:22 UTC 复读 **1,046,271**；02:23 UTC 再读 **1,047,057** | https://groups.roblox.com/v1/groups/819859458 | [官方API] |
+| 类型 | RPG / Action RPG；服务器上限 15 人 | 2026-12-31 games API `genre_l1: RPG` / `genre_l2: Action RPG` / `maxPlayers: 15` | [官方API] |
 | 创建时间 | 2026-10-19 18:37 UTC（北京时间 10-20 02:37） | develop API `created` `2026-10-19T18:37:19.74Z` | [官方API] |
-| 最近更新 | 任务快照 games API `updated`：**2026-12-24T19:13:46.25Z**（**北京时间 12-25 03:13**）。此前一次记录是 `2026-12-24T02:05:48.548Z`。本仓库 2026-12-25 02:19 UTC 复读 develop API `updated` 为 **`2026-12-25T01:02:24.448Z`**（北京时间 12-25 09:02），晚于任务快照。公开 games API 本次返回 `isContentRestricted: true` / title unavailable，未能从该接口重读 `updated` | 任务快照 games API；本仓库 develop API | [官方API] |
-| 官方简介 | 已从「John Calamity」改为：`EARLY ACCESS IS CLOSED` / `Only players who already have early access can play right now. It can't be bought any more.` 无兑换码 | 任务快照 games API description；本仓库 develop API `description` 同文 | [官方API] |
-| 体验可见性 | develop API：`privacyType: Private`，`isActive: false`，`isArchived: false`。公开 games API 对 universe 10771959469 返回 content restricted。公开服务器列表仍能读到进行中的 Public 服 | https://develop.roblox.com/v1/universes/10771959469 ；games API；https://games.roblox.com/v1/games/113191753203169/servers/Public | [官方API] |
-| 实时在线 | 任务说明快照 **29**（约 02:17 UTC；Early Access 开放期间约 30,000）。本仓库未能从受限的 games API 重读 `playing`。02:19 UTC 公开服务器列表首页可见 4 个 Public 服、合计 7 人，该列表不是完整在线人数 | 任务快照 games API `playing`；本仓库 servers API | [官方API] |
-| 访问量 / 收藏 | 任务说明快照访问量 **7,552,208**。本仓库未能从受限的 games API 重读 visits / favoritedCount。12-24 复读收藏为 46,212，本次未重测收藏 | 任务快照 games API | [官方API] |
-| 好评率 | **30,832 👍 / 3,540 👎 ≈ 89.7%**（任务快照与本仓库 2026-12-25 复读一致） | https://games.roblox.com/v1/games/votes?universeIds=10771959469 | [官方API] |
-| 其他两个官方页面 | ① universe 10781936114 ② universe 10787103821。2026-12-25 games API 仍返回 title unavailable / content restricted，playing 与 visits 为 0 | universe 映射 API | [官方API] |
-| Early Access 通行证 | id **2130770337**，名称 `Early Access`。**`isForSale: false`，`price: null`**。`updated` **`2026-12-24T19:10:14.303Z`**（北京时间 12-25 03:10）。描述仍为 “Play Calamity during early access. Unlocks on your Roblox account.” 2026-12-24 该通行证为 400 Robux 且 `isForSale: true` | https://apis.roblox.com/game-passes/v1/universes/10771959469/game-passes?passView=Full ；https://apis.roblox.com/game-passes/v1/game-passes/2130770337/product-info | [官方API] |
-| 仍在售的通行证 | Private Server **100 Robux**（id 2127410442，`isForSale: true`）。Colored Black Flash **150 Robux**（id 2123562189，`isForSale: true`；描述：黑闪改成咒力颜色，可在 Store 开关；未承诺加伤害） | 同上 game-passes API | [官方API] |
+| 最近更新 | 任务快照与本仓库 2026-12-31 复读 games API `updated`：**2026-12-30T22:52:03.876Z**（**北京时间 12-31 06:52**）。develop API 同窗口 `updated` 仍为 **`2026-12-28T01:02:25.667Z`**，与 games API 不一致，正文以 games API 为准并记录该差异 | 任务快照 games API；本仓库 games API 与 develop API | [官方API] **[冲突]** |
+| 官方简介 | 仍为：`CALAMITY is a Open World Voxel Jujutsu Kaisen Game.` / `💻 \| All Devices` / `Developed by Sushi Deluxe Studios`。无兑换码。原文语法按官方接口照录 | 任务快照 games API description；本仓库 games API 与 develop API `description` 同文 | [官方API] |
+| 体验可见性 | develop API：`privacyType: Public`，`isActive: true`，`isArchived: false`。公开 games API：`price: null`，`isContentRestricted: false` | https://develop.roblox.com/v1/universes/10771959469 ；games API | [官方API] |
+| 价格 / 准入 | **免费完整发售。** games API `price: null`。游戏已离开付费 Early Access / Closed Access | 任务快照与本仓库 2026-12-31 games API | [官方API] |
+| 实时在线 | 任务说明快照约 **178,107**（约 02:18 UTC）。本仓库 2026-12-31 02:22 UTC 复读 **177,974**；02:23 UTC 再读 **177,874** | 任务快照 games API `playing`；本仓库 games API | [官方API] |
+| 访问量 / 收藏 | 任务说明快照访问量 **25,436,363**、收藏 **151,779**。本仓库 2026-12-31 02:22 UTC 复读访问量 **25,451,443**、收藏 **151,905**；02:23 UTC 再读访问量 **25,458,488**、收藏 **151,952** | 任务快照 games API；本仓库 games API `visits` / `favoritedCount` | [官方API] |
+| 好评率 | 本仓库 2026-12-31 02:22 UTC 复读 **361,761 👍 / 11,833 👎 ≈ 96.8%**；02:23 UTC 再读 **361,601 👍 / 11,831 👎 ≈ 96.8%**。12-28 快照约 90.1%，完整发售后票数结构已变，不得沿用旧百分比 | https://games.roblox.com/v1/games/votes?universeIds=10771959469 | [官方API] |
+| 其他两个官方页面 | ① universe 10781936114 ② universe 10787103821。2026-12-31 games API 仍返回 title unavailable / content restricted，playing 与 visits 为 0 | universe 映射 API | [官方API] |
+| Early Access 通行证 | id **2130770337**，名称 `Early Access`。**`isForSale: false`，`price: null`**。`updated` 仍为 **`2026-12-24T19:10:14.303Z`**。描述仍为 “Play Calamity during early access. Unlocks on your Roblox account.” | https://apis.roblox.com/game-passes/v1/universes/10771959469/game-passes?passView=Full&pageSize=50 | [官方API] |
+| 仍在售的通行证 | Private Server **100 Robux**（id 2127410442，`isForSale: true`）。Colored Black Flash **150 Robux**（id 2123562189，`isForSale: true`；描述：黑闪改成咒力颜色，可在 Store 开关；未承诺加伤害）。**新增** Emotes **99 Robux**（id **2133665145**，`isForSale: true`，`created` **`2026-12-26T21:11:56.13Z`**；描述：解锁 emote wheel，含舞蹈、姿势、坐下及其音乐，账号每个栏位可用） | 同上 game-passes API | [官方API] |
 | 另外两个 universe 的 EA 通行证 | 2026-12-23：`isForSale: false`，`price: null`。12-18 记录的 800 Robux 已不能当作现价。本次未重读这两张通行证 | 对应 universe 的 game-passes API | [官方API] |
-| 徽章 | 主 universe 公开徽章接口返回 **0 个徽章**（2026-12-25 复读） | https://badges.roblox.com/v1/universes/10771959469/badges | [官方API] |
-| 虚拟活动 | 主 universe 返回空列表（2026-12-25 复读） | https://apis.roblox.com/virtual-events/v1/universes/10771959469/virtual-events | [官方API] |
-| Early Access 日期 | 2026-12-16 开始付费 Early Access | 12-18 通行证文字「available December 16th」 | [官方API 文字 + 二手] |
-| 当前准入 | **Paid Early Access 已关闭。** 官方简介写明：只有已经拥有 early access 的玩家现在能玩，并且不能再购买。Roblox 官页与官方 Trello **均未公布**正式公测日期 | 官方简介；Trello `dateLastActivity` 未变 | [官方API] + [官方Trello] |
-| 正式公测 | 「EA 后约一周」只有 1 位创作者（Sentra）说法。2026-12-25 官方简介与官方 Trello 仍未公布公测日期。不得把任何未官宣日期写成官方事实 | https://robloxcalamity.org/release-date/ ；官方简介；官方 Trello | [二手·单一来源]；官方未公布 |
-| 官方 Discord | **https://discord.gg/calamitygame**，服务器名 CALAMITY，「the #1 roblox jjk game」。任务快照 **177,476 成员 / 63,781 在线**。本仓库 2026-12-25 复读 **177,493 成员 / 63,781 在线** | https://discord.com/api/v10/invites/calamitygame?with_counts=true ；官方 Trello `Discord & Game Link` 卡片 | [官方API] + [官方Trello] |
-| 官方 Support Discord | Trello 卡片列出 **https://discord.gg/k3qHKnpX8Q**，说明为 support / questions / reports / assistance。2026-12-23 Discord invite API 返回 **Invite is expired**（code 50270）。2026-12-24 再读返回 **404**。2026-12-25 再读返回 **Invite is expired**（code 50270）。正文可记录该 URL 来自官方 Trello，但不得写成当前仍可加入 | Trello 卡片；https://discord.com/api/v10/invites/k3qHKnpX8Q?with_counts=true | [官方Trello]；邀请状态 [官方API] **[冲突/失效]** |
-| 官方 Trello | **https://trello.com/b/K8NvypWm/calamity-official**。看板名 `Calamity Official`，描述 `Official Trello for the calamity Roblox game`，`dateLastActivity` **2026-12-23T21:57:02.120Z**（Sukuna's Vessel 卡片更新时刻，2026-12-25 未变）。任务说明记 249 张未关闭卡片；本仓库 2026-12-25 读取 JSON 为 **250** 张未关闭卡片、9 张已关闭。`Discord & Game Link` 卡片链到主 Discord、Support Discord、群组 `https://www.roblox.com/communities/819859458/Sushi-Deluxe-Studios#!/about`、游戏页。看板未写 Closed Access 或公测日期 | https://trello.com/b/K8NvypWm.json | [官方Trello] |
+| 徽章 | 主 universe 公开徽章接口返回 **0 个徽章**（2026-12-31 复读） | https://badges.roblox.com/v1/universes/10771959469/badges | [官方API] |
+| 虚拟活动 | 2026-12-28 为空列表。2026-12-31 复读出现公开活动 **UPDATE 1**：`description` / `displayDescription` 均为 `New Content`，`subtitle` / `displaySubtitle` 均为 `???`，`startUtc` **2027-01-02T22:30:21.665+00:00**，`endUtc` **2027-01-06T22:33:21.665+00:00**，`createdUtc` **2026-12-30T00:00:24.613+00:00**。活动正文没有首领、掉落或兑换码细节，**不得**把 UPDATE 1 写成已公布的 patch notes | https://apis.roblox.com/virtual-events/v1/universes/10771959469/virtual-events | [官方API] |
+| Early Access 日期 | 2026-12-16 开始付费 Early Access。2026-12-25 进入 Closed Access | 12-18 通行证文字「available December 16th」；12-25 官方简介 | [官方API 文字 + 二手] |
+| 当前准入 | **免费完整发售已上线。** 官页标题 `CALAMITY [RELEASE]`，`price: null`，体验 `Public` / `isActive: true`。Early Access 通行证仍不可购买 | 官方 games API；develop API；game-passes API | [官方API] |
+| 正式公测时刻 | 官方 API 确认 2026-12-28 01:02 UTC 前后游戏已公开、免费、标题为 RELEASE。粉丝站 `robloxcalamity.wiki/release-date/`（Updated December 28, 2026）写免费发售于 **2026-12-27 20:00 EST / 2026-12-28 01:00 UTC** 开放，并称该时刻来自官方 release trailer。本仓库未独立重读该预告片，**精确到分钟的开放时刻按二手收录**，不得写成官方 API 原文 | 官方 API `updated`；https://robloxcalamity.wiki/release-date/ | [官方API] 确认已发售；精确时刻 [二手] |
+| 官方 Discord | **https://discord.gg/calamitygame**，服务器名 CALAMITY，「the #1 roblox jjk game」。本仓库 2026-12-31 复读 **269,154 成员 / 113,937 在线** | https://discord.com/api/v10/invites/calamitygame?with_counts=true ；官方 Trello `Discord & Game Link` 卡片 | [官方API] + [官方Trello] |
+| 官方 Support Discord | Trello 卡片列出 **https://discord.gg/k3qHKnpX8Q**，说明为 support / questions / reports / assistance。2026-12-23 Discord invite API 返回 **Invite is expired**（code 50270）。2026-12-24 再读返回 **404**。2026-12-25 再读返回 **Invite is expired**（code 50270）。2026-12-28 再读仍返回 **Invite is expired**（code 50270），HTTP 404。2026-12-31 再读仍返回 **Invite is expired**（code 50270），HTTP 404。正文可记录该 URL 来自官方 Trello，但不得写成当前仍可加入 | Trello 卡片；https://discord.com/api/v10/invites/k3qHKnpX8Q?with_counts=true | [官方Trello]；邀请状态 [官方API] **[冲突/失效]** |
+| 官方 Trello | **https://trello.com/b/K8NvypWm/calamity-official**。看板名 `Calamity Official`，描述 `Official Trello for the calamity Roblox game`，`dateLastActivity` **2026-12-31T00:30:33.028Z**（Finger Bearer 卡片更新时刻）。本仓库 2026-12-31 读取 JSON 为 **285** 张未关闭卡片、9 张已关闭。新增列表含 `MATERIALS (CRAFTING)` 与 `POINTS OF INTEREST`。`Discord & Game Link` 卡片链到主 Discord、Support Discord、群组 `https://www.roblox.com/communities/819859458/Sushi-Deluxe-Studios#!/about`、游戏页。看板仍无 Codes 列表。`GAME INFORMATION` 卡片仍链到 EA place `86116326628319`，与当前主 place `113191753203169` 不是同一条，正文不得把该 EA 链接写成现役入口 | https://api.trello.com/1/boards/K8NvypWm?fields=name,dateLastActivity&lists=open&list_fields=name&cards=open&card_fields=name,desc,idList,dateLastActivity ；https://trello.com/b/K8NvypWm.json | [官方Trello] |
 | Fandom | roblox-calamity.fandom.com 已关闭（粉丝站 12-15 记录） | https://robloxcalamity.org/wiki/ | [二手] |
 | Reddit / TikTok | r/Calamity_Roblox；TikTok @calamityrblx | 12-18 粉丝站记录，本次未重测 | [二手] |
 
-游戏当前为 **CALAMITY [CLOSED ACCESS]**。Paid Early Access 已关闭，Early Access 通行证不可购买。官方未公布免费公测日期。不得把 12-25 的 develop API 时间戳写成一份新的 patch notes：Trello Changelogs 卡片仍停在 12-22。
+游戏当前为 **CALAMITY [RELEASE]**，免费完整发售。Paid Early Access 与 Closed Access 均已结束，Early Access 通行证仍不可购买。不得把 12-28 或 12-30 的 API 时间戳写成一份新的 patch notes：Trello Changelogs 卡片仍停在 12-22。12-30/12-31 官方 Trello 已补上首领、Raid、制作护符、首领材料与四套新服装，正文只收录卡片原文。官方虚拟活动 UPDATE 1 只写了 `New Content` / `???`，不得扩写成未公布机制。粉丝站列出的篮球场、Early Access 补偿道具等，本次仍未在官方 Trello 或官方简介核到，正文不得当作已验证机制。
 
 ## 2. 兑换码（Codes）
 
 | 核查来源 | 日期 | 结论 |
 |---|---|---|
-| Destructoid https://www.destructoid.com/calamity-codes/ | 任务说明：Updated December 23, 2026 口径仍无码。本仓库 2026-12-25 抓取被 Cloudflare 拦截，未能复读正文 | 以任务说明与 12-24 复读为准：无活跃码、无过期码。本次未能独立重读 |
-| Beebom https://beebom.com/calamity-codes/ | Updated December 22, 2026；本仓库 2026-12-25 复读 | 「the game doesn't have a code redemption system at the moment」；无码。该页仍写 “currently in early access mode”，准入状态以官方 API 为准，不采用该页旧状态 |
-| Pro Game Guides https://progameguides.com/roblox/calamity-codes/ | 任务说明：Updated December 24, 2026。本仓库 2026-12-25 抓取被 Cloudflare 拦截，未能复读正文 | 任务说明：仍为 0 active / 0 expired。本次未能独立重读 |
-| calamitycodes.com https://calamitycodes.com/ | Last checked December 24, 2026, 03:48 UTC；本仓库 2026-12-25 复读 | 「0 working codes」。页面仍写 paid Early Access / `CALAMITY [EARLY ACCESS]`，准入状态以官方 API 为准。该站兑换步骤含未确认的「Codes button」猜测，**不得抄进本 wiki** |
-| robloxcalamity.org https://robloxcalamity.org/codes/ | 页面仍写 checked December 15, 2026；本仓库 2026-12-25 复读 | 「0 Calamity codes listed」。该站数字整体停在 12-15，只作「仍无码」旁证，不作现价、现人数或当前准入来源 |
-| 官方 Trello https://trello.com/b/K8NvypWm/calamity-official | 2026-12-25 读取看板 JSON，250 张未关闭卡片；`dateLastActivity` 仍为 2026-12-23T21:57:02.120Z | 卡片名与描述中 **0** 处提及 codes / redeem / promo |
-| Roblox 官页简介 | 2026-12-25 | 「EARLY ACCESS IS CLOSED」两句，无码 |
+| Destructoid https://www.destructoid.com/calamity-codes/ | 任务说明：Updated December 30, 2026。本仓库 2026-12-31 页面抓取读到 Updated December 30, 2026 | 「There are no active codes.」「There are no expired codes.」「We haven't found a CALAMITY code system just yet.」 |
+| Beebom https://beebom.com/calamity-codes/ | 任务说明：Updated December 29, 2026。本仓库 2026-12-31 复读 | 「the game doesn't have a code redemption system at the moment」；无码。该页评论区仍问 “are you enjoying the early access”，准入状态以官方 API 为准，不采用该页旧状态 |
+| Pro Game Guides https://progameguides.com/roblox/calamity-codes/ | 任务说明：Updated December 30, 2026。本仓库 2026-12-31 页面抓取读到 Updated December 30, 2026 | 「There are currently no active or expired codes.」标题现为 `[RELEASE]` |
+| calamitycodes.com https://calamitycodes.com/ | Last checked December 30, 2026, 14:20 UTC；本仓库 2026-12-31 复读 | 「0 working codes」。该站已写 full release is open。兑换步骤若仍含未确认按钮猜测，**不得抄进本 wiki** |
+| robloxcalamity.wiki https://robloxcalamity.wiki/codes/ | Updated December 31, 2026；本仓库 2026-12-31 复读 | 「No codes yet — checked December 31, 2026」。该页另写开发者曾承诺发售码与补偿码；本仓库未在官方简介或官方 Trello 核到该承诺原文，**不得**写成官方事实 |
+| robloxcalamity.org https://robloxcalamity.org/codes/ | 页面仍写 checked December 15, 2026；本仓库 2026-12-28 复读，本次未重抓 | 「0 Calamity codes listed」。该站数字整体停在 12-15，只作「仍无码」旁证，不作现价、现人数或当前准入来源 |
+| 官方 Trello https://trello.com/b/K8NvypWm/calamity-official | 2026-12-31 读取看板 JSON，285 张未关闭卡片；`dateLastActivity` 为 2026-12-31T00:30:33.028Z | 卡片名与描述中 **0** 处提及 codes / redeem / promo |
+| Roblox 官页简介 | 2026-12-31 | 「CALAMITY is a Open World Voxel Jujutsu Kaisen Game.」等三行，无码 |
 | MrGuider / BloxArchive / calamitygame.wiki | 仍为 2026-12-18 记录，本次未重抓页面 | 当时均为无有效码 |
 
-**结论：可核验的 Active Codes = 0 个；Expired Codes = 0 个；游戏内兑换入口 = 未确认。** 2026-12-25 复核未发现新码。
+**结论：可核验的 Active Codes = 0 个；Expired Codes = 0 个；游戏内兑换入口 = 未确认。** 2026-12-31 复核未发现新码。完整发售上线、12-30 游戏更新、Trello 首领/Raid 更新本身都不是兑换码。
 
 - 易混码：TheReturn、Summer2026、Sorry4TheWait 属于 **Auras of Calamity**，在本游戏无效。
 - 兑换步骤：目前只能写「尚未确认兑换入口」，**不得**照抄通用 Settings 步骤，也不得抄 calamitycodes.com 的未确认按钮猜测。
-- codes 页策略：`codes:` 数组留空；最后核查日期 **2026-12-25**；官方等待渠道写主 Discord + 已核验官方 Trello。Support Discord 只作为 Trello 列出的 URL，并注明 12-23 邀请过期、12-24 邀请接口 404、12-25 再次返回邀请过期。
+- codes 页策略：`codes:` 数组留空；最后核查日期 **2026-12-31**；官方等待渠道写主 Discord + 已核验官方 Trello。Support Discord 只作为 Trello 列出的 URL，并注明 12-23 邀请过期、12-24 邀请接口 404、12-25 再次返回邀请过期、12-28 仍返回邀请过期、12-31 仍返回邀请过期。
 
 ## 3. 2026-12-22 官方 Trello Changelogs（原文）
 
@@ -92,7 +94,7 @@
 - settings scroll all the way now
 - parties now work on controller
 
-说明：更新日志写的是 `Technique Extinguishment`；技巧列表卡片名是 `Cursed Technique Extinguishment`。World Cutting Slash 只出现在这条 changelog，技巧列表未把它写成独立术式，正文不得擅自归到 Shrine 或其他术式。2026-12-25 的官方接口时间戳已跳到 Closed Access 窗口，但 Changelogs 卡片仍停在 12-22，**不得**把 12-24 或 12-25 的 API 时间戳写成一份新的 patch notes。
+说明：更新日志写的是 `Technique Extinguishment`；技巧列表卡片名是 `Cursed Technique Extinguishment`。World Cutting Slash 只出现在这条 changelog，技巧列表未把它写成独立术式，正文不得擅自归到 Shrine 或其他术式。2026-12-28 与 2026-12-30 的官方接口时间戳已跳动，但 Changelogs 卡片仍停在 12-22，**不得**把 12-24、12-25、12-28 或 12-30 的 API 时间戳写成一份新的 patch notes。
 
 ## 4. 官方 Trello 其他可核验摘要
 
@@ -100,28 +102,38 @@
 
 ### 4.1 BOSSES | RAIDS | MAMMOTH (WIP)
 
-12-22 更新过的卡片：`Maki Zen'in`、`Mei Mei`（均为 `2026-12-22T23:20` UTC）。名单：
+2026-12-30/31 重读。列表仍带 `(WIP)`。12-28 表里的掉率已被 12-30 卡片改写，**不得**继续写 Hanami's Bud 10%、Jogo's Fur Colar 10%、Choso's Vest 10%、或 “set 每槽 1 件保底” 的旧句。Toji 卡片名现为 **Toji Fushiguro**，不再是 Toji Zen'in。
 
-| 分组 | 名称 | 卡片文字（有则照录） |
-|---|---|---|
-| Raid Boss | Ogi Zen'in | Courage Ember: Guaranteed drop, 1-2 each time。Can be fought at the final wave of “Ton Room” |
-| Veil Boss | Hanami | Hanami's set 每槽 1 件保底；Hanami's Bud 10%。Journal 可追踪 |
-| Veil Boss | Jogo | Jogo's set 每槽 1 件保底；Jogo's Fur Colar（看板拼写）10%。Journal 可追踪 |
-| Veil Boss | Choso | Choso's set 每槽 1 件保底；Choso's Vest 10%。Journal 可追踪 |
-| Challenge Boss | Mei Mei | Mei Mei's set 每槽 1 件保底。Journal 可追踪 |
-| Challenge Boss | Maki Zen'in | Maki's set 每槽 1 件保底；Soul Split Katana 1%。Journal 可追踪 |
-| Challenge Boss | Naoya Zen'in | Location can be tracked in journal |
-| Challenge Boss | Toji Zen'in | Location can be tracked in journal |
-| Challenge Boss | Yuta Okkotsu | Location can be tracked in journal |
+| 分组 | 名称 | 卡片文字（有则照录） | 卡片时间 |
+|---|---|---|---|
+| Raid Boss | Finger Bearer | Drops: Sukuna’s Finger - 1-3% ( First defeat gives one guaranteed )。Fight him on the 10th wave of Finger Bearer Raid | 2026-12-31T00:30:33Z |
+| Raid Boss | Ogi Zen'in | Courage Ember: 100% for 1, 35% for a second。Can be fought at the final wave of “Ton Room” | 2026-12-30T22:03:30Z |
+| Veil Boss | Ryomen Sukuna | Find him near Fuyumine Cave。Uses Shrine。Sukuna’s Set: 40% each piece, guaranteed。Sukuna’s Scarf: 20%。Once all pieces have been obtained, drops Y$3500 | 2026-12-31T00:14:14Z |
+| Veil Boss | Hanami | Hanami’s Set: 40% each piece, guaranteed。Hanami’s Bud: 20%。Once all pieces have been obtained, drops Y$3500。Location can be tracked in journal | 2026-12-30T22:55:06Z |
+| Veil Boss | Jogo | Jogo’s Set: 40% each piece, guaranteed。Jogo’s Fur Colar（看板拼写）: 20%。Once all pieces have been obtained, drops Y$3500。Volcano Heart: 100% for 1, 35% for a second。Journal 可追踪 | 2026-12-30T22:58:02Z |
+| Veil Boss | Choso | Choso’s Set: 40% each piece, guaranteed。Choso’s Vest: 20%。Once all pieces have been obtained, drops Y$3500。Journal 可追踪 | 2026-12-30T22:55:39Z |
+| Challenge Boss | Megumi Fushiguro | Find him in the Detention Centre。Uses Ten Shadows。Once defeated, he summons the **Eight-Handled Sword Divergent Sila Divine General Mahoraga**。Once Mahoraga is defeated, Megumi’s body is brought back up from the shadows. and drops his Seal。Megumi’s Set: 50% each piece, guaranteed。Once both pieces have been obtained, drops Y$3500。Scrap of Shadow: 100% for 1, 35% for a second | 2026-12-31T00:14:24Z |
+| Challenge Boss | Satoru Gojo | Talk to him at Jujutsu High (Curse Level 50)。Uses Limitless。Gojo’s Set: 40% each piece, guaranteed。Gojo’s Blindfold: 20%。Once all pieces have been obtained, drops Y$3500。Sliver of Infinity: 100% for 1, 35% for a second | 2026-12-31T00:14:27Z |
+| Challenge Boss | Hiromi Higuruma | Talk to him in Kuchiba to fight him。Uses Deadly Sentencing。Higuruma’s Set: 50% each piece, guaranteed。Once both pieces have been obtained, drops Y$3500。Attorney Badge: 100% for 1, 35% for a second | 2026-12-31T00:14:31Z |
+| Challenge Boss | Mei Mei | Mei Mei’s Set: 50% each piece, guaranteed。Bound Crow Feather: 100% for 1, 35% for a second。Once all pieces have been obtained, drops Y$3500。Journal 可追踪 | 2026-12-30T22:59:42Z |
+| Challenge Boss | Maki Zen'in | Maki’s Set: 50% each piece, guaranteed。Soul Split Katana: 1% Chance。Journal 可追踪 | 2026-12-30T22:59:36Z |
+| Challenge Boss | Naoya Zen'in | Naoya’s Set: 50% each piece, guaranteed。Frozen Frame: 100% for 1, 35% for a second。Tanto: 10% drop。Once all pieces have been obtained, drops Y$3500。Journal 可追踪 | 2026-12-30T22:59:55Z |
+| Challenge Boss | Toji Fushiguro | Once all pieces have been obtained, drops Y$3500。Location can be tracked in journal。卡片未写具体掉落件数或地点名 | 2026-12-30T23:00:56Z |
+| Challenge Boss | Yuta Okkotsu | Once all pieces have been obtained, drops Y$3500。Location can be tracked in journal。卡片未写具体套装掉率 | 2026-12-30T22:57:13Z |
 
-12-18 粉丝名单里的 Mammoth Curse、Reaper Mantis、Spider Mother、Frost Sovereign、Giant Centipede、Ditch Crawler **未出现在这张 WIP 首领列表**。正文若继续保留那些名字，必须标明它们来自早期粉丝整理，不是这张官方列表。Hanami 页 12-18 写的「Cursed Warehouse 10 波」本次未在 Hanami 卡片上看到，不能用 Trello 去“证实”或“否定”该波数。Ogi 卡片写的是最终波 “Ton Room”，与 12-18 自动字幕「Zenin estate 15 waves」不是同一句来源。
+12-18 粉丝名单里的 Mammoth Curse、Reaper Mantis、Spider Mother、Frost Sovereign、Giant Centipede、Ditch Crawler **未出现在这张 WIP 首领列表**。正文若继续保留那些名字，必须标明它们来自早期粉丝整理，不是这张官方列表。
 
-### 4.2 CRAFTING（武器卡片 2026-12-22 更新）
+Hanami 卡片仍未写 Cursed Warehouse。2026-12-30 新增的 `Cursed Warehouse Raid` 兴趣点卡片写的是永不结束的咒灵波次、保护金库咒物，**没有**写 10 波后出 Hanami。12-18「Cursed Warehouse 10 波然后 Hanami」只能保留为早期粉丝说法，并标明与现行官方 Raid 卡片冲突。Ogi 卡片仍写最终波 “Ton Room”；同日 `Ton Room Raid` 卡片写 15 波、第 15 波出 Ogi Zen'in，这两句现在可以互相印证，但仍不要改写成未写出的地图坐标。
 
-- Charms：Shell Charm、Whetstone Charm、Frame Charm、Ring Charm、Brother's Charm、Volcano Charm、Seed Charm、Ember Charm。
+Sukuna’s Finger 的 1-3% 是 Finger Bearer 卡片掉落，不是 Sukuna's Vessel 那条「每个 boss 1-3%」。两条都按原文保留，不得合并成一张掉落表。
+
+### 4.2 CRAFTING（2026-12-31 重读）
+
+- Charms（旧 8 张 + 新 5 张）：Nail Charm、Infinity Charm、Lens Charm、Hound Charm、Verdict Charm（均为 `2026-12-31T00:27–00:28Z`，描述为空）、Shell Charm、Whetstone Charm、Frame Charm、Ring Charm、Brother's Charm、Volcano Charm、Seed Charm、Ember Charm。
 - Weapons：Soul Split Katana、Inverted Spear of Heaven、Kamutoke、Playful Cloud、Mei Mei's Axe、Chain of a Thousand Miles、Katana、Rapier、Glock、Tanto、Glaive Staff、Bow。
-- 制作卡片描述目前是 `image.webp`，**没有文字材料表**。不得从截图臆造配方。
+- 旧制作卡片描述目前是 `image.webp`；新 5 张护符描述为空。**没有文字材料表**。不得从截图或空卡片臆造配方。
 - 12-18 展示名单里的 Dagger、Dual Pistols、Sukuna's Dagger 未出现在这张 CRAFTING 武器名单。两份名单来源不同，不要合并成“官方完整武器库”。
+- WEAPONS 列表卡片另写获取途径（照录，不补掉率）：Kamutoke「Or as a drop from Sukuna Boss」；Soul Split Katana「Or as a drop from Maki boss」；Inverted Spear of Heaven、Chain of a Thousand Miles、Playful Cloud「Or as a drop from Toji boss」。这些句子没有写出百分比。
 
 ### 4.3 SPECIALS（`Sukuna's Vessel (0.25%)` 于 2026-12-23T21:57:02Z 更新）
 
@@ -206,6 +218,40 @@ Trello `Character Creation` 卡片（`dateLastActivity` `2026-12-21T22:12:56.231
 | SPARKLESS | Gives 4 Point | You can never land a Black Flash. | 2026-12-23T18:39:11Z |
 | BURNS OUT | Gives 4 Point | Using your technique 3 times within 8 seconds causes it to burn out. Your technique becomes unavailable for 5 seconds. | 2026-12-23T18:39:21Z |
 | CAN'T FINISH IT | Gives 4 Point | When a person falls below 40% health, your hits against them deal 35% less damage. This effect does not apply to curses. | 2026-12-23T18:39:28Z |
+
+### 4.8 POINTS OF INTEREST（2026-12-30 新增列表）
+
+列表含分组卡 `RAIDS`、`TOWNS`、`ESTATES`，后两张只有标题，**没有城镇或宅邸名单**。Raid 卡片原文：
+
+| 卡片 | 原文要点 | 卡片时间 |
+|---|---|---|
+| Finger Bearer Raid | 9 Waves of Curses in varying Grades ( Grade 2 - Special Grade)。10th Wave spawns the Finger Bearer | 2026-12-30T04:31:15Z |
+| Star Religious Group Raid | Fight the Star Religious Members for 10 waves。Every 5th Wave brings the Bag Head Sorcerer, and his clones | 2026-12-30T04:08:58Z |
+| Ton Room Raid | Fend off against the Zen’in Clan for 15 waves。Every 5th Wave brings a captain of the Kukuru Unit, stronger each time。15th wave spawns Ogi Zen'in | 2026-12-30T04:10:09Z |
+| Disciplinary Pit Raid | Constant, Never-ending waves of Curses, varying in Grade。every 5th wave brings a stronger foe, and ends when you, and/or your party dies | 2026-12-30T04:42:10Z |
+| Cursed Warehouse Raid | Constant, Never-ending waves of Curses, Varying in Grade。Protect the Cursed Objects and Tools in the vault, and the mission ends when you, and/or your party dies, or if all the Cursed Objects and Tools are successfully stolen。Every 5th wave brings a stronger foe | 2026-12-30T04:42:39Z |
+
+### 4.9 MATERIALS (CRAFTING)（2026-12-30/31）
+
+分组卡 `BOSS MATERIALS`。材料卡描述目前为空，正文只写名称，不编用途或配方数量：
+
+- 新 11 张：Cracked Lens、Sliver of Infinity、Black Nail、Scrap of Shadow、Bound Crow Feather、Disaster Seed、Death Painting's Blood、Volcano Heart、Rika's Ribbon、Toji's Whetstone、Frozen Frame
+- 另有 Courage Ember（`2026-12-31T00:23:52Z` 更新，描述仍空）
+
+已在首领卡片写明掉落的材料：Volcano Heart（Jogo）、Scrap of Shadow（Megumi）、Sliver of Infinity（Gojo）、Bound Crow Feather（Mei Mei）、Frozen Frame（Naoya）、Courage Ember（Ogi）。其余材料卡**没有**对应首领掉落句，不得自行配对。
+
+### 4.10 CLOTHING 新首领套装（2026-12-31T00:13Z）
+
+四张新卡都有分件数值，照录：
+
+| 套装 | 分件与数值 | 获取句 |
+|---|---|---|
+| Gojo's Set | Gojo’s Jacket: +19 Intelligence, +26 Barrier, +2 Warmth。Gojo’s Slacks: +19 Agility, +13 Barrier, +1 Warmth | Obtained by defeating Satoru Gojo |
+| Sukuna's Set | Sukuna’s Kimono: +19 Strength, +26 Output, +1 Warmth。Sukuna’s Kimono Skirt: +16 Strength, +16 Output, +1 Warmth | 卡片未再写获取句；Sukuna 首领卡写掉落该套装 |
+| Megumi's Set | Megumi’s Uniform: +22 Defense, +22 Output。Megumi’s Trousers: +19 Reserves, +19 Agility | 卡片未再写获取句；Megumi 首领卡写掉落该套装 |
+| Higuruma's Set | Higuruma’s Jacket: +22 Intelligence, +22 Output。Higuruma’s Trousers: +19 Agility, +19 Barrier | 卡片未再写获取句；Higuruma 首领卡写掉落该套装 |
+
+旧套装卡（Maki / Mei Mei / Jogo / Choso / Yuta / Hanami / Naoya / Toji）仍是图片，没有文字数值。ACCESSORIES 列表 12-31 未新增 Gojo’s Blindfold、Sukuna’s Scarf、Attorney Badge 卡片；这三件只出现在对应首领掉落句，没有单独饰品数值。
 
 ## 5. 核心机制与数据（12-18 粉丝整理，除非上节已用 Trello 覆盖）
 
